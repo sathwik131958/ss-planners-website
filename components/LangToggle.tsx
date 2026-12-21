@@ -14,7 +14,7 @@ export function LangToggle({ lang, label }: { lang: Lang; label: string }) {
       lang={other}
       hrefLang={other}
       title={label}
-      className="btn min-w-20 border border-navy px-3 text-sm text-navy hover:bg-navy hover:text-white"
+      className="btn min-w-16 border border-navy px-3 text-sm text-navy hover:bg-navy hover:text-white"
     >
       {other === "te" ? "తెలుగు" : "English"}
     </Link>

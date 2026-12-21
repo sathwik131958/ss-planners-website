@@ -77,6 +77,16 @@ html[lang="te"] :is(h1, h2, h3) {
   .field {
     @apply mt-1 block min-h-12 w-full rounded-lg border border-muted/60 bg-white px-3 text-base text-ink;
   }
+  .choice {
+    @apply flex min-h-12 cursor-pointer items-center justify-center rounded-lg border border-muted/60 bg-white px-3 py-2 text-center font-semibold text-navy;
+  }
+  .choice:has(:checked) {
+    @apply border-navy bg-navy text-white;
+  }
+  .choice:has(:focus-visible) {
+    outline: 3px solid var(--color-orange-dark);
+    outline-offset: 2px;
+  }
   .chip {
     @apply inline-flex items-center rounded-full px-3 py-1 text-sm font-semibold;
   }

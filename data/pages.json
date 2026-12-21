@@ -1,0 +1,200 @@
+{
+  "home": {
+    "title": {
+      "en": "Know the price before you build",
+      "te": "ఇల్లు కట్టే ముందే ధర తెలుసుకోండి"
+    },
+    "intro": {
+      "en": "We design and build your house end to end, materials and labour included, at an agreed per square foot price, with an update from the site every day.",
+      "te": "సామగ్రి, కూలీతో సహా మీ ఇంటిని మొదటి నుండి చివరి వరకు డిజైన్ చేసి కడతాం. చదరపు అడుగుకు ముందే నిర్ణయించిన ధర, ప్రతిరోజూ సైట్ నుండి అప్‌డేట్."
+    },
+    "metaTitle": {
+      "en": "House construction in Parkal, Hanumakonda and Warangal",
+      "te": "పరకాల, హనుమకొండ, వరంగల్‌లో ఇంటి నిర్మాణం"
+    },
+    "description": {
+      "en": "Licensed surveyor and builder. Turnkey house construction with fixed per sq ft packages, building plans, LRS, approvals and land survey.",
+      "te": "లైసెన్స్ పొందిన సర్వేయర్, బిల్డర్. చదరపు అడుగు ప్యాకేజీలతో ఇంటి నిర్మాణం, ప్లాన్లు, LRS, అనుమతులు, భూమి సర్వే."
+    }
+  },
+  "packages": {
+    "title": {
+      "en": "Packages and prices",
+      "te": "ప్యాకేజీలు, ధరలు"
+    },
+    "intro": {
+      "en": "Three packages with a clear per square foot rate, what you get, which materials are used and what costs extra.",
+      "te": "చదరపు అడుగు ధర, ఏమి లభిస్తుంది, ఏ సామగ్రి వాడతాం, దేనికి అదనం: మూడు ప్యాకేజీలు."
+    },
+    "metaTitle": {
+      "en": "House construction packages and per sq ft rates",
+      "te": "ఇంటి నిర్మాణ ప్యాకేజీలు, చదరపు అడుగు ధరలు"
+    },
+    "description": {
+      "en": "Compare Basic, Standard and Premium house construction packages: rate per sq ft, inclusions, exclusions and material brands.",
+      "te": "బేసిక్, స్టాండర్డ్, ప్రీమియం ప్యాకేజీలు: చదరపు అడుగు ధర, ఉండేవి, అదనపు ఖర్చులు, సామగ్రి బ్రాండ్లు."
+    }
+  },
+  "estimator": {
+    "title": {
+      "en": "House cost estimator",
+      "te": "ఇంటి ఖర్చు అంచనా"
+    },
+    "intro": {
+      "en": "Enter the built-up area, floors and package to see an indicative price range at once.",
+      "te": "నిర్మాణ విస్తీర్ణం, అంతస్తులు, ప్యాకేజీ ఎంచుకుంటే సుమారు ధర వెంటనే కనిపిస్తుంది."
+    },
+    "metaTitle": {
+      "en": "House construction cost calculator",
+      "te": "ఇంటి నిర్మాణ ఖర్చు కాలిక్యులేటర్"
+    },
+    "description": {
+      "en": "Get an indicative house construction cost for Parkal, Hanumakonda and Warangal in seconds.",
+      "te": "పరకాల, హనుమకొండ, వరంగల్‌లో ఇల్లు కట్టడానికి సుమారు ఖర్చు క్షణాల్లో తెలుసుకోండి."
+    }
+  },
+  "services": {
+    "title": {
+      "en": "Our services",
+      "te": "మా సేవలు"
+    },
+    "intro": {
+      "en": "From measuring the land to handing over the keys.",
+      "te": "భూమి కొలవడం నుండి తాళాలు అప్పగించే వరకు."
+    },
+    "metaTitle": {
+      "en": "Construction, plans, LRS, approvals and land survey",
+      "te": "నిర్మాణం, ప్లాన్లు, LRS, అనుమతులు, భూమి సర్వే"
+    },
+    "description": {
+      "en": "House construction, building plans, LRS and layouts, municipality and panchayat approvals and land survey.",
+      "te": "ఇంటి నిర్మాణం, బిల్డింగ్ ప్లాన్లు, LRS, లేఅవుట్లు, మున్సిపల్, పంచాయతీ అనుమతులు, భూమి సర్వే."
+    }
+  },
+  "projects": {
+    "title": {
+      "en": "Projects",
+      "te": "ప్రాజెక్టులు"
+    },
+    "intro": {
+      "en": "Size, budget, and the planned time against the actual time, including the ones that ran late and why.",
+      "te": "విస్తీర్ణం, బడ్జెట్, అనుకున్న గడువు, పట్టిన సమయం. ఆలస్యమైనవి, వాటి కారణాలతో సహా."
+    },
+    "metaTitle": {
+      "en": "House projects with budgets and timelines",
+      "te": "బడ్జెట్, గడువులతో మా ఇళ్ల ప్రాజెక్టులు"
+    },
+    "description": {
+      "en": "Case studies of houses with location, area, budget, planned and actual timeline and stage photos.",
+      "te": "స్థలం, విస్తీర్ణం, బడ్జెట్, అనుకున్న, పట్టిన సమయం, దశల ఫోటోలతో ఇళ్ల వివరాలు."
+    }
+  },
+  "process": {
+    "title": {
+      "en": "Process and quality",
+      "te": "పని విధానం, నాణ్యత"
+    },
+    "intro": {
+      "en": "Seven stages, the quality checks at each one, when you pay, and what is covered afterwards.",
+      "te": "ఏడు దశలు, ప్రతి దశలో నాణ్యత తనిఖీలు, చెల్లింపులు ఎప్పుడు, తర్వాత వారంటీ."
+    },
+    "metaTitle": {
+      "en": "How we build: stages, quality checks, payments",
+      "te": "మేము ఎలా కడతాం: దశలు, నాణ్యత తనిఖీలు, చెల్లింపులు"
+    },
+    "description": {
+      "en": "Build stages with quality checks, payment schedule, approvals and warranty terms.",
+      "te": "నిర్మాణ దశలు, నాణ్యత తనిఖీలు, చెల్లింపు దశలు, అనుమతులు, వారంటీ."
+    }
+  },
+  "dailyUpdate": {
+    "title": {
+      "en": "A daily update from your site",
+      "te": "మీ సైట్ నుండి ప్రతిరోజూ అప్‌డేట్"
+    },
+    "intro": {
+      "en": "This is the kind of message you receive on WhatsApp at the end of each working day.",
+      "te": "ప్రతి పని రోజు చివర మీకు వాట్సాప్‌లో వచ్చే సందేశం ఇలా ఉంటుంది."
+    },
+    "metaTitle": {
+      "en": "Daily site updates on WhatsApp",
+      "te": "వాట్సాప్‌లో రోజువారీ సైట్ అప్‌డేట్లు"
+    },
+    "description": {
+      "en": "See a sample daily report: work done, labour count, photos and the plan for the next day.",
+      "te": "నమూనా రోజువారీ రిపోర్ట్: చేసిన పని, కూలీల సంఖ్య, ఫోటోలు, రేపటి ప్లాన్."
+    }
+  },
+  "team": {
+    "title": {
+      "en": "Who builds your house",
+      "te": "మీ ఇల్లు ఎవరు కడతారు"
+    },
+    "intro": {
+      "en": "Our own people, and the specialists we subcontract. We tell you which is which.",
+      "te": "మా సొంత బృందం, బయటి నిపుణులు. ఎవరు ఎవరో స్పష్టంగా చెబుతాం."
+    },
+    "metaTitle": {
+      "en": "Our team",
+      "te": "మా బృందం"
+    },
+    "description": {
+      "en": "The proprietor, site supervisor, in-house crew and subcontracted specialists.",
+      "te": "యజమాని, సైట్ సూపర్‌వైజర్, సొంత బృందం, బయటి నిపుణులు."
+    }
+  },
+  "plans": {
+    "title": {
+      "en": "House plan ideas",
+      "te": "ఇంటి ప్లాన్ ఆలోచనలు"
+    },
+    "intro": {
+      "en": "Filter sample plans by plot size, facing, bedrooms and Vastu, then ask us to fit one to your plot.",
+      "te": "స్థలం పరిమాణం, ముఖం, పడకగదులు, వాస్తు ప్రకారం ప్లాన్లు చూసి, మీ స్థలానికి మార్చమని అడగండి."
+    },
+    "metaTitle": {
+      "en": "House plans by plot size, facing and BHK",
+      "te": "స్థలం, ముఖం, BHK ప్రకారం ఇంటి ప్లాన్లు"
+    },
+    "description": {
+      "en": "Sample house plans, including Vastu-based plans, for plots from 100 to 267 square yards.",
+      "te": "100 నుండి 267 చదరపు గజాల స్థలాలకు నమూనా ఇంటి ప్లాన్లు, వాస్తు ప్లాన్లతో సహా."
+    }
+  },
+  "faq": {
+    "title": {
+      "en": "Questions people ask",
+      "te": "తరచుగా అడిగే ప్రశ్నలు"
+    },
+    "intro": {
+      "en": "Delays, hidden costs, approvals, loans, materials and payments.",
+      "te": "ఆలస్యం, దాచిన ఖర్చులు, అనుమతులు, లోన్, సామగ్రి, చెల్లింపులు."
+    },
+    "metaTitle": {
+      "en": "Frequently asked questions",
+      "te": "తరచుగా అడిగే ప్రశ్నలు"
+    },
+    "description": {
+      "en": "Answers about building a house: delays, hidden costs, approvals, LRS, Vastu, loans and warranty.",
+      "te": "ఇల్లు కట్టడం గురించి జవాబులు: ఆలస్యం, ఖర్చులు, అనుమతులు, LRS, వాస్తు, లోన్, వారంటీ."
+    }
+  },
+  "contact": {
+    "title": {
+      "en": "Enquire or book a site visit",
+      "te": "విచారించండి లేదా సైట్ విజిట్ బుక్ చేయండి"
+    },
+    "intro": {
+      "en": "Tell us a little about your plot. Pick a time if you would like us to visit or meet.",
+      "te": "మీ స్థలం గురించి కొంచెం చెప్పండి. కలవాలనుకుంటే లేదా స్థలం చూడాలనుకుంటే సమయం ఎంచుకోండి."
+    },
+    "metaTitle": {
+      "en": "Contact and book a site visit",
+      "te": "సంప్రదించండి, సైట్ విజిట్ బుక్ చేయండి"
+    },
+    "description": {
+      "en": "Call, WhatsApp or send an enquiry. Office in Parkal; serving Parkal, Hanumakonda and Warangal.",
+      "te": "కాల్, వాట్సాప్ లేదా విచారణ పంపండి. పరకాలలో కార్యాలయం; పరకాల, హనుమకొండ, వరంగల్‌లో సేవలు."
+    }
+  }
+}

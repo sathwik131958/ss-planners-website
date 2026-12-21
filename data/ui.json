@@ -138,5 +138,269 @@
       "en": "Go to home page",
       "te": "హోమ్ పేజీకి వెళ్లండి"
     }
+  },
+  "packages": {
+    "perSqft": {
+      "en": "per sq ft",
+      "te": "చదరపు అడుగుకు"
+    },
+    "popular": {
+      "en": "Most chosen",
+      "te": "ఎక్కువ మంది ఎంచుకునేది"
+    },
+    "included": {
+      "en": "What is included",
+      "te": "ధరలో ఉండేవి"
+    },
+    "extra": {
+      "en": "What's extra (not in the rate)",
+      "te": "అదనపు ఖర్చులు (ధరలో లేవు)"
+    },
+    "materials": {
+      "en": "Materials",
+      "te": "సామగ్రి"
+    },
+    "item": {
+      "en": "Item",
+      "te": "వస్తువు"
+    },
+    "brandGrade": {
+      "en": "Brand and grade",
+      "te": "బ్రాండ్, గ్రేడ్"
+    },
+    "sampleBrands": {
+      "en": "Brands shown are samples and will be confirmed.",
+      "te": "ఇక్కడ చూపిన బ్రాండ్లు నమూనా మాత్రమే. తర్వాత ఖరారు చేస్తాం."
+    },
+    "estimate": {
+      "en": "Estimate my budget",
+      "te": "నా బడ్జెట్ అంచనా వేయండి"
+    },
+    "estimateWith": {
+      "en": "Estimate with {name}",
+      "te": "{name}తో అంచనా"
+    },
+    "ctaTitle": {
+      "en": "What would your house cost?",
+      "te": "మీ ఇంటికి ఎంత ఖర్చవుతుంది?"
+    }
+  },
+  "estimator": {
+    "area": {
+      "en": "Built-up area (sq ft, all floors together)",
+      "te": "నిర్మాణ విస్తీర్ణం (చ.అ., అన్ని అంతస్తులు కలిపి)"
+    },
+    "areaError": {
+      "en": "Enter an area between {min} and {max} sq ft.",
+      "te": "{min} నుండి {max} చ.అ. మధ్య విస్తీర్ణం ఇవ్వండి."
+    },
+    "floors": {
+      "en": "Floors",
+      "te": "అంతస్తులు"
+    },
+    "package": {
+      "en": "Package",
+      "te": "ప్యాకేజీ"
+    },
+    "helper": {
+      "en": "Not sure of the area? Use your plot size",
+      "te": "విస్తీర్ణం తెలియదా? స్థలం పరిమాణంతో లెక్కించండి"
+    },
+    "plot": {
+      "en": "Plot size (sq yards)",
+      "te": "స్థలం పరిమాణం (చ. గజాలు)"
+    },
+    "suggestion": {
+      "en": "Suggested built-up area: {area} sq ft (about {coverage}% of the plot on each floor).",
+      "te": "సూచించే నిర్మాణ విస్తీర్ణం: {area} చ.అ. (ప్రతి అంతస్తులో స్థలంలో సుమారు {coverage}%)."
+    },
+    "useArea": {
+      "en": "Use this area",
+      "te": "ఈ విస్తీర్ణం వాడండి"
+    },
+    "result": {
+      "en": "Estimated cost",
+      "te": "సుమారు ఖర్చు"
+    },
+    "empty": {
+      "en": "Enter the built-up area to see the price range.",
+      "te": "ధర చూడటానికి నిర్మాణ విస్తీర్ణం ఇవ్వండి."
+    },
+    "detailTitle": {
+      "en": "Get a detailed quote",
+      "te": "వివరమైన కొటేషన్ పొందండి"
+    },
+    "detailIntro": {
+      "en": "Leave your mobile number and we will send a detailed estimate.",
+      "te": "మీ మొబైల్ నంబర్ ఇవ్వండి, వివరమైన అంచనా పంపుతాం."
+    },
+    "submit": {
+      "en": "Get detailed quote",
+      "te": "వివరమైన కొటేషన్ పొందండి"
+    },
+    "waIntro": {
+      "en": "Hi, please send me a detailed estimate.",
+      "te": "నమస్కారం, నాకు వివరమైన అంచనా పంపండి."
+    }
+  },
+  "form": {
+    "name": {
+      "en": "Your name",
+      "te": "మీ పేరు"
+    },
+    "phone": {
+      "en": "Mobile number",
+      "te": "మొబైల్ నంబర్"
+    },
+    "location": {
+      "en": "Location of the plot",
+      "te": "స్థలం ఉన్న ఊరు"
+    },
+    "plotSize": {
+      "en": "Plot size (sq yards)",
+      "te": "స్థలం పరిమాణం (చ. గజాలు)"
+    },
+    "budget": {
+      "en": "Budget range",
+      "te": "బడ్జెట్"
+    },
+    "ownPlot": {
+      "en": "Do you own a plot?",
+      "te": "మీకు సొంత స్థలం ఉందా?"
+    },
+    "yes": {
+      "en": "Yes",
+      "te": "అవును"
+    },
+    "no": {
+      "en": "Not yet",
+      "te": "ఇంకా లేదు"
+    },
+    "timeline": {
+      "en": "When do you want to start?",
+      "te": "ఎప్పుడు మొదలుపెట్టాలనుకుంటున్నారు?"
+    },
+    "choose": {
+      "en": "Choose",
+      "te": "ఎంచుకోండి"
+    },
+    "optional": {
+      "en": "optional",
+      "te": "ఐచ్ఛికం"
+    },
+    "regarding": {
+      "en": "Regarding",
+      "te": "విషయం"
+    },
+    "required": {
+      "en": "Please fill this in.",
+      "te": "దయచేసి ఇది నింపండి."
+    },
+    "phoneError": {
+      "en": "Enter a 10-digit mobile number.",
+      "te": "10 అంకెల మొబైల్ నంబర్ ఇవ్వండి."
+    },
+    "consent": {
+      "en": "By submitting, you agree that we may call or message you about this enquiry.",
+      "te": "సమర్పించడం ద్వారా, ఈ విచారణ గురించి మేము కాల్ లేదా మెసేజ్ చేయడానికి మీరు అంగీకరిస్తున్నారు."
+    },
+    "submit": {
+      "en": "Submit",
+      "te": "సమర్పించండి"
+    },
+    "successTitle": {
+      "en": "Thank you. One more step.",
+      "te": "ధన్యవాదాలు. ఇంకొక్క అడుగు."
+    },
+    "successDemo": {
+      "en": "This is a demo, so nothing has been saved. Send the details on WhatsApp to reach us.",
+      "te": "ఇది డెమో కాబట్టి ఏమీ సేవ్ కాలేదు. మమ్మల్ని చేరడానికి వివరాలను వాట్సాప్‌లో పంపండి."
+    },
+    "successLive": {
+      "en": "Send the details on WhatsApp so we can reply quickly.",
+      "te": "త్వరగా జవాబు ఇవ్వడానికి వివరాలను వాట్సాప్‌లో పంపండి."
+    },
+    "openWhatsapp": {
+      "en": "Open in WhatsApp",
+      "te": "వాట్సాప్‌లో పంపండి"
+    },
+    "edit": {
+      "en": "Change details",
+      "te": "వివరాలు మార్చండి"
+    },
+    "waIntro": {
+      "en": "Hi, I have an enquiry.",
+      "te": "నమస్కారం, నాకు ఒక విచారణ ఉంది."
+    },
+    "budget1": {
+      "en": "Below ₹15 lakh",
+      "te": "₹15 లక్షల లోపు"
+    },
+    "budget2": {
+      "en": "₹15–25 lakh",
+      "te": "₹15–25 లక్షలు"
+    },
+    "budget3": {
+      "en": "₹25–40 lakh",
+      "te": "₹25–40 లక్షలు"
+    },
+    "budget4": {
+      "en": "Above ₹40 lakh",
+      "te": "₹40 లక్షల పైన"
+    },
+    "time1": {
+      "en": "Within 3 months",
+      "te": "3 నెలల్లో"
+    },
+    "time2": {
+      "en": "In 3–6 months",
+      "te": "3–6 నెలల్లో"
+    },
+    "time3": {
+      "en": "After 6 months",
+      "te": "6 నెలల తర్వాత"
+    },
+    "time4": {
+      "en": "Just exploring",
+      "te": "ఇంకా ఆలోచిస్తున్నాను"
+    }
+  },
+  "slot": {
+    "title": {
+      "en": "Book a site visit or consultation",
+      "te": "సైట్ విజిట్ లేదా సంప్రదింపు బుక్ చేయండి"
+    },
+    "day": {
+      "en": "Day",
+      "te": "రోజు"
+    },
+    "time": {
+      "en": "Time",
+      "te": "సమయం"
+    },
+    "morning": {
+      "en": "Morning",
+      "te": "ఉదయం"
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "te": "మధ్యాహ్నం"
+    },
+    "evening": {
+      "en": "Evening",
+      "te": "సాయంత్రం"
+    },
+    "note": {
+      "en": "We will confirm the time by phone.",
+      "te": "సమయాన్ని ఫోన్‌లో నిర్ధారిస్తాం."
+    },
+    "visit": {
+      "en": "Visit slot",
+      "te": "విజిట్ సమయం"
+    },
+    "clear": {
+      "en": "Clear visit time",
+      "te": "విజిట్ సమయం తీసేయండి"
+    }
   }
 }
