@@ -528,5 +528,205 @@
       "en": "All projects",
       "te": "అన్ని ప్రాజెక్టులు"
     }
+  },
+  "services": {
+    "how": {
+      "en": "How it works",
+      "te": "ఇది ఎలా జరుగుతుంది"
+    },
+    "ctaTitle": {
+      "en": "Not sure which service you need?",
+      "te": "ఏ సేవ కావాలో తెలియడం లేదా?"
+    }
+  },
+  "process": {
+    "stages": {
+      "en": "Build stages and quality checks",
+      "te": "నిర్మాణ దశలు, నాణ్యత తనిఖీలు"
+    },
+    "stage": {
+      "en": "Stage {n}",
+      "te": "దశ {n}"
+    },
+    "checks": {
+      "en": "Quality checks",
+      "te": "నాణ్యత తనిఖీలు"
+    },
+    "payments": {
+      "en": "Payment stages",
+      "te": "చెల్లింపు దశలు"
+    },
+    "paymentsNote": {
+      "en": "Sample schedule. The agreed schedule is written into your agreement.",
+      "te": "ఇది నమూనా షెడ్యూల్. నిర్ణయించిన షెడ్యూల్ ఒప్పందంలో రాస్తాం."
+    },
+    "approvals": {
+      "en": "Approvals",
+      "te": "అనుమతులు"
+    },
+    "warranty": {
+      "en": "Warranty",
+      "te": "వారంటీ"
+    },
+    "cta": {
+      "en": "Book consultation",
+      "te": "సంప్రదింపు బుక్ చేయండి"
+    },
+    "ctaTitle": {
+      "en": "Talk through your house with us",
+      "te": "మీ ఇంటి గురించి మాతో మాట్లాడండి"
+    }
+  },
+  "daily": {
+    "promiseTitle": {
+      "en": "The promise",
+      "te": "మా హామీ"
+    },
+    "promise": {
+      "en": "On every working day while your house is being built, you get one message on WhatsApp.",
+      "te": "మీ ఇల్లు కడుతున్నంత కాలం ప్రతి పని రోజు వాట్సాప్‌లో ఒక సందేశం వస్తుంది."
+    },
+    "point1": {
+      "en": "What was done today",
+      "te": "ఈరోజు చేసిన పని"
+    },
+    "point2": {
+      "en": "How many people worked",
+      "te": "ఎంత మంది పనిచేశారు"
+    },
+    "point3": {
+      "en": "Photos from the site",
+      "te": "సైట్ ఫోటోలు"
+    },
+    "point4": {
+      "en": "The plan for the next day",
+      "te": "రేపటి పని ప్లాన్"
+    },
+    "sampleTitle": {
+      "en": "Sample reports",
+      "te": "నమూనా రిపోర్టులు"
+    },
+    "work": {
+      "en": "Work done",
+      "te": "చేసిన పని"
+    },
+    "labour": {
+      "en": "Workers on site",
+      "te": "సైట్‌లో కూలీలు"
+    },
+    "next": {
+      "en": "Tomorrow",
+      "te": "రేపు"
+    },
+    "photoAlt": {
+      "en": "Site photo {n}, {date}",
+      "te": "సైట్ ఫోటో {n}, {date}"
+    },
+    "ctaTitle": {
+      "en": "Want updates like this for your house?",
+      "te": "మీ ఇంటికీ ఇలాంటి అప్‌డేట్లు కావాలా?"
+    }
+  },
+  "team": {
+    "inhouse": {
+      "en": "In-house",
+      "te": "సొంత బృందం"
+    },
+    "subcontract": {
+      "en": "Subcontracted",
+      "te": "సబ్‌కాంట్రాక్ట్"
+    },
+    "disclosureTitle": {
+      "en": "Our own team and subcontractors",
+      "te": "సొంత బృందం, సబ్‌కాంట్రాక్టర్లు"
+    },
+    "disclosure": {
+      "en": "Structure and masonry are done by our regular crew. Electrical, plumbing, carpentry and painting are subcontracted and checked by us. We remain responsible to you for all of it. (Sample arrangement, to be confirmed.)",
+      "te": "స్ట్రక్చర్, మేస్త్రీ పనులు మా రోజువారీ బృందం చేస్తుంది. ఎలక్ట్రికల్, ప్లంబింగ్, వడ్రంగి, పెయింటింగ్ పనులు బయటివారికి ఇచ్చి మేము తనిఖీ చేస్తాం. అన్నింటికీ మీకు బాధ్యులం మేమే. (ఇది నమూనా ఏర్పాటు, ఖరారు చేయాలి.)"
+    },
+    "ctaTitle": {
+      "en": "Meet us before you decide",
+      "te": "నిర్ణయించే ముందు మమ్మల్ని కలవండి"
+    }
+  },
+  "plans": {
+    "plot": {
+      "en": "Plot size",
+      "te": "స్థలం పరిమాణం"
+    },
+    "facing": {
+      "en": "Facing",
+      "te": "ముఖం"
+    },
+    "bhk": {
+      "en": "Bedrooms",
+      "te": "పడకగదులు"
+    },
+    "vastu": {
+      "en": "Vastu",
+      "te": "వాస్తు"
+    },
+    "sqyd": {
+      "en": "sq yards",
+      "te": "చ. గజాలు"
+    },
+    "all": {
+      "en": "All",
+      "te": "అన్నీ"
+    },
+    "none": {
+      "en": "No plans match these filters. Ask us for one.",
+      "te": "ఈ ఫిల్టర్లకు ప్లాన్లు లేవు. మమ్మల్ని అడగండి."
+    },
+    "count": {
+      "en": "{n} shown",
+      "te": "{n} చూపిస్తున్నాం"
+    },
+    "vastuYes": {
+      "en": "Vastu-based",
+      "te": "వాస్తు ప్రకారం"
+    },
+    "vastuNo": {
+      "en": "Not Vastu-based",
+      "te": "వాస్తు ప్రకారం కాదు"
+    },
+    "east": {
+      "en": "East",
+      "te": "తూర్పు"
+    },
+    "west": {
+      "en": "West",
+      "te": "పడమర"
+    },
+    "north": {
+      "en": "North",
+      "te": "ఉత్తరం"
+    },
+    "south": {
+      "en": "South",
+      "te": "దక్షిణం"
+    },
+    "customise": {
+      "en": "Customise this plan",
+      "te": "ఈ ప్లాన్ మార్పించండి"
+    },
+    "waMessage": {
+      "en": "Hi, I'd like to customise this plan: {title}, {size} sq yards ({id}).",
+      "te": "నమస్కారం, ఈ ప్లాన్‌ను నా స్థలానికి మార్చాలి: {title}, {size} చ. గజాలు ({id})."
+    },
+    "ctaTitle": {
+      "en": "Have a different plot size?",
+      "te": "మీ స్థలం పరిమాణం వేరేనా?"
+    }
+  },
+  "faq": {
+    "ctaTitle": {
+      "en": "Your question is not here?",
+      "te": "మీ ప్రశ్న ఇక్కడ లేదా?"
+    },
+    "cta": {
+      "en": "WhatsApp us",
+      "te": "వాట్సాప్ చేయండి"
+    }
   }
 }
