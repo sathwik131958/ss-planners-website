@@ -728,5 +728,91 @@
       "en": "WhatsApp us",
       "te": "వాట్సాప్ చేయండి"
     }
+  },
+  "home": {
+    "badge": {
+      "en": "Licensed surveyor and builder",
+      "te": "లైసెన్స్ పొందిన సర్వేయర్, బిల్డర్"
+    },
+    "serving": {
+      "en": "Serving {areas}",
+      "te": "{areas}లో సేవలు"
+    },
+    "heroAlt": {
+      "en": "A house built by {name}",
+      "te": "{name} కట్టిన ఇల్లు"
+    },
+    "proofsTitle": {
+      "en": "Why people can trust us",
+      "te": "మమ్మల్ని ఎందుకు నమ్మవచ్చు"
+    },
+    "priceTitle": {
+      "en": "Fixed price",
+      "te": "స్థిర ధర"
+    },
+    "priceText": {
+      "en": "Packages from {rate} per sq ft, with what costs extra listed up front.",
+      "te": "చదరపు అడుగుకు {rate} నుండి ప్యాకేజీలు. అదనపు ఖర్చులు ముందే స్పష్టంగా చెబుతాం."
+    },
+    "priceLink": {
+      "en": "See packages",
+      "te": "ప్యాకేజీలు చూడండి"
+    },
+    "updatesTitle": {
+      "en": "Daily updates",
+      "te": "రోజువారీ అప్‌డేట్లు"
+    },
+    "updatesText": {
+      "en": "Work done, workers, photos and tomorrow's plan on WhatsApp.",
+      "te": "చేసిన పని, కూలీలు, ఫోటోలు, రేపటి ప్లాన్ వాట్సాప్‌లో."
+    },
+    "updatesLink": {
+      "en": "See a sample update",
+      "te": "నమూనా అప్‌డేట్ చూడండి"
+    },
+    "recordTitle": {
+      "en": "On-time record",
+      "te": "సమయపాలన"
+    },
+    "recordText": {
+      "en": "{onTime} of {total} projects shown were finished on time. The late ones say why.",
+      "te": "చూపిన {total} ప్రాజెక్టుల్లో {onTime} సమయానికి పూర్తయ్యాయి. ఆలస్యమైన వాటి కారణాలూ చెబుతాం."
+    },
+    "recordLink": {
+      "en": "See the projects",
+      "te": "ప్రాజెక్టులు చూడండి"
+    },
+    "featured": {
+      "en": "Featured project",
+      "te": "ప్రత్యేక ప్రాజెక్ట్"
+    },
+    "teaserTitle": {
+      "en": "What will your house cost?",
+      "te": "మీ ఇంటికి ఎంత ఖర్చవుతుంది?"
+    },
+    "teaserArea": {
+      "en": "Built-up area (sq ft)",
+      "te": "నిర్మాణ విస్తీర్ణం (చ.అ.)"
+    },
+    "teaserSubmit": {
+      "en": "See price range",
+      "te": "ధర చూడండి"
+    },
+    "services": {
+      "en": "What we do",
+      "te": "మేము చేసే పనులు"
+    },
+    "allServices": {
+      "en": "All services",
+      "te": "అన్ని సేవలు"
+    },
+    "testimonials": {
+      "en": "From house owners",
+      "te": "ఇంటి యజమానుల మాటలు"
+    },
+    "ctaTitle": {
+      "en": "Start with a free estimate",
+      "te": "ఉచిత అంచనాతో మొదలుపెట్టండి"
+    }
   }
 }
