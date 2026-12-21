@@ -7,7 +7,7 @@ import { ProjectCard } from "@/components/ProjectCard";
 import { SectionHeading } from "@/components/SectionHeading";
 import packages from "@/data/packages.json";
 import services from "@/data/services.json";
-import { formatRate } from "@/lib/estimate";
+import { formatRate, MAX_AREA, MIN_AREA } from "@/lib/estimate";
 import { fill, getLocalized, href, t } from "@/lib/i18n";
 import { getLang } from "@/lib/params";
 import { monthsLate, projects } from "@/lib/projects";
@@ -57,7 +57,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
             <form action={`${href(lang, "/estimator")}/`} className="card space-y-3">
               <label className="block font-semibold text-navy">
                 {labels.teaserArea}
-                <input className="field" type="number" name="area" inputMode="numeric" min={200} max={20000} placeholder="1200" />
+                <input className="field" type="number" name="area" inputMode="numeric" min={MIN_AREA} max={MAX_AREA} placeholder="1200" />
               </label>
               <button type="submit" className="btn btn-primary w-full">{labels.teaserSubmit}</button>
             </form>
