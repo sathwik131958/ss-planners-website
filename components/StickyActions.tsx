@@ -18,9 +18,11 @@ export function StickyActions({ lang }: { lang: Lang }) {
         <Link href={href(lang, "/estimator")} className={`${item} bg-orange-dark text-white`}><RupeeIcon />{c.getEstimate}</Link>
       </nav>
       {/* Wider screens get a floating WhatsApp button instead of the bar. */}
-      <a href={chat} target="_blank" rel="noopener" className="btn btn-whatsapp fixed bottom-5 right-5 z-50 hidden rounded-full shadow-lg md:inline-flex">
-        <ChatIcon />{c.whatsapp}
-      </a>
+      <aside aria-label={c.quickActions} className="fixed bottom-5 right-5 z-50 hidden md:block">
+        <a href={chat} target="_blank" rel="noopener" className="btn btn-whatsapp rounded-full shadow-lg">
+          <ChatIcon />{c.whatsapp}
+        </a>
+      </aside>
     </>
   );
 }

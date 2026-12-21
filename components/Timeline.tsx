@@ -4,14 +4,12 @@ export function Timeline({ rows }: { rows: { label: string; months: number; text
   return (
     <dl className="space-y-3">
       {rows.map((row) => (
-        <div key={row.label}>
-          <div className="flex justify-between gap-3">
-            <dt className="font-semibold">{row.label}</dt>
-            <dd>{row.text}</dd>
-          </div>
-          <div aria-hidden="true" className="mt-1 h-3 rounded-full bg-line">
+        <div key={row.label} className="flex flex-wrap justify-between gap-x-3">
+          <dt className="font-semibold">{row.label}</dt>
+          <dd>{row.text}</dd>
+          <dd aria-hidden="true" className="mt-1 h-3 w-full rounded-full bg-line">
             <div className={`h-full rounded-full ${row.late ? "bg-orange" : "bg-teal"}`} style={{ width: `${(row.months / longest) * 100}%` }} />
-          </div>
+          </dd>
         </div>
       ))}
     </dl>

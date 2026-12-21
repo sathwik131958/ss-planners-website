@@ -15,6 +15,8 @@ export function LangToggle({ lang, label }: { lang: Lang; label: string }) {
       hrefLang={other}
       title={label}
       className="btn min-w-16 border border-navy px-3 text-sm text-navy hover:bg-navy hover:text-white"
+      // The one Telugu word on an English page uses the phone's own font, so no webfont is downloaded for it.
+      style={other === "te" ? { fontFamily: "system-ui, sans-serif" } : undefined}
     >
       {other === "te" ? "తెలుగు" : "English"}
     </Link>

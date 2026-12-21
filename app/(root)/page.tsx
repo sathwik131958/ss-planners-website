@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
+import { siteUrl } from "@/lib/siteUrl";
 
-export const metadata: Metadata = { title: site.businessName, alternates: { canonical: "/en/" } };
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  title: site.businessName,
+  alternates: { canonical: "/en/" },
+};
 
 /** A static export cannot send a server redirect, so "/" forwards with a meta refresh. */
 export default function RootRedirect() {
