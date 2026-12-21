@@ -402,5 +402,131 @@
       "en": "Clear visit time",
       "te": "విజిట్ సమయం తీసేయండి"
     }
+  },
+  "projects": {
+    "area": {
+      "en": "Area",
+      "te": "ప్రాంతం"
+    },
+    "size": {
+      "en": "Size",
+      "te": "పరిమాణం"
+    },
+    "package": {
+      "en": "Package",
+      "te": "ప్యాకేజీ"
+    },
+    "all": {
+      "en": "All",
+      "te": "అన్నీ"
+    },
+    "nearby": {
+      "en": "Nearby villages",
+      "te": "సమీప గ్రామాలు"
+    },
+    "small": {
+      "en": "Up to 1,200 sq ft",
+      "te": "1,200 చ.అ. వరకు"
+    },
+    "medium": {
+      "en": "1,201–2,000 sq ft",
+      "te": "1,201–2,000 చ.అ."
+    },
+    "large": {
+      "en": "Above 2,000 sq ft",
+      "te": "2,000 చ.అ. పైన"
+    },
+    "none": {
+      "en": "No projects match these filters.",
+      "te": "ఈ ఫిల్టర్లకు సరిపోయే ప్రాజెక్టులు లేవు."
+    },
+    "count": {
+      "en": "{n} shown",
+      "te": "{n} చూపిస్తున్నాం"
+    },
+    "location": {
+      "en": "Location",
+      "te": "స్థలం"
+    },
+    "builtUp": {
+      "en": "Built-up area",
+      "te": "నిర్మాణ విస్తీర్ణం"
+    },
+    "sqft": {
+      "en": "sq ft",
+      "te": "చ.అ."
+    },
+    "floors": {
+      "en": "Floors",
+      "te": "అంతస్తులు"
+    },
+    "budget": {
+      "en": "Budget",
+      "te": "బడ్జెట్"
+    },
+    "onTime": {
+      "en": "On time",
+      "te": "సమయానికి పూర్తి"
+    },
+    "late": {
+      "en": "{n} month late",
+      "te": "{n} నెల ఆలస్యం"
+    },
+    "timeline": {
+      "en": "Planned vs actual time",
+      "te": "అనుకున్న సమయం, పట్టిన సమయం"
+    },
+    "planned": {
+      "en": "Planned",
+      "te": "అనుకున్నది"
+    },
+    "actual": {
+      "en": "Actual",
+      "te": "పట్టింది"
+    },
+    "months": {
+      "en": "{n} months",
+      "te": "{n} నెలలు"
+    },
+    "why": {
+      "en": "Why it ran late",
+      "te": "ఆలస్యానికి కారణం"
+    },
+    "stages": {
+      "en": "Stage photos",
+      "te": "దశల వారీ ఫోటోలు"
+    },
+    "photoAlt": {
+      "en": "{stage}, photo {n} of {project}",
+      "te": "{project}: {stage} ఫోటో {n}"
+    },
+    "video": {
+      "en": "Walkthrough video",
+      "te": "వీడియో"
+    },
+    "videoSoon": {
+      "en": "Video coming soon",
+      "te": "వీడియో త్వరలో"
+    },
+    "testimonial": {
+      "en": "What the owner said",
+      "te": "యజమాని మాట"
+    },
+    "view": {
+      "en": "View project",
+      "te": "ప్రాజెక్ట్ చూడండి"
+    },
+    "visit": {
+      "en": "Visit a site / Enquire",
+      "te": "సైట్ చూడండి / విచారించండి"
+    },
+    "ctaTitle": {
+      "en": "Want to see a house in person?",
+      "te": "ఇల్లు నేరుగా చూడాలనుకుంటున్నారా?"
+    },
+    "back": {
+      "en": "All projects",
+      "te": "అన్ని ప్రాజెక్టులు"
+    }
   }
 }
