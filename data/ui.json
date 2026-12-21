@@ -1,0 +1,142 @@
+{
+  "nav": {
+    "home": {
+      "en": "Home",
+      "te": "హోమ్"
+    },
+    "packages": {
+      "en": "Packages",
+      "te": "ప్యాకేజీలు"
+    },
+    "estimator": {
+      "en": "Estimator",
+      "te": "ఖర్చు అంచనా"
+    },
+    "services": {
+      "en": "Services",
+      "te": "సేవలు"
+    },
+    "projects": {
+      "en": "Projects",
+      "te": "ప్రాజెక్టులు"
+    },
+    "process": {
+      "en": "Process",
+      "te": "పని విధానం"
+    },
+    "dailyUpdate": {
+      "en": "Daily update",
+      "te": "రోజువారీ అప్‌డేట్"
+    },
+    "team": {
+      "en": "Team",
+      "te": "మా బృందం"
+    },
+    "plans": {
+      "en": "Plans",
+      "te": "ఇంటి ప్లాన్లు"
+    },
+    "faq": {
+      "en": "FAQ",
+      "te": "ప్రశ్నలు"
+    },
+    "contact": {
+      "en": "Contact",
+      "te": "సంప్రదించండి"
+    }
+  },
+  "common": {
+    "call": {
+      "en": "Call",
+      "te": "కాల్ చేయండి"
+    },
+    "whatsapp": {
+      "en": "WhatsApp",
+      "te": "వాట్సాప్"
+    },
+    "getEstimate": {
+      "en": "Get estimate",
+      "te": "అంచనా పొందండి"
+    },
+    "freeEstimate": {
+      "en": "Get free estimate",
+      "te": "ఉచిత అంచనా పొందండి"
+    },
+    "enquire": {
+      "en": "Enquire",
+      "te": "విచారించండి"
+    },
+    "menu": {
+      "en": "Menu",
+      "te": "మెనూ"
+    },
+    "skip": {
+      "en": "Skip to content",
+      "te": "విషయానికి వెళ్లండి"
+    },
+    "language": {
+      "en": "Change language",
+      "te": "భాష మార్చండి"
+    },
+    "quickActions": {
+      "en": "Quick actions",
+      "te": "త్వరిత చర్యలు"
+    },
+    "mainNav": {
+      "en": "Main menu",
+      "te": "ప్రధాన మెనూ"
+    },
+    "demoBanner": {
+      "en": "Sample data for demo",
+      "te": "ఇది డెమో కోసం నమూనా సమాచారం"
+    },
+    "sample": {
+      "en": "Sample",
+      "te": "నమూనా"
+    },
+    "sampleImage": {
+      "en": "Sample image",
+      "te": "నమూనా చిత్రం"
+    },
+    "address": {
+      "en": "Office",
+      "te": "కార్యాలయం"
+    },
+    "phones": {
+      "en": "Phone",
+      "te": "ఫోన్"
+    },
+    "areas": {
+      "en": "Areas we serve",
+      "te": "మేము సేవలందించే ప్రాంతాలు"
+    },
+    "hours": {
+      "en": "Working hours",
+      "te": "పని సమయాలు"
+    },
+    "quickLinks": {
+      "en": "Quick links",
+      "te": "ముఖ్యమైన లింకులు"
+    },
+    "proprietor": {
+      "en": "Proprietor",
+      "te": "యజమాని"
+    },
+    "licence": {
+      "en": "Licence number",
+      "te": "లైసెన్స్ నంబర్"
+    },
+    "licenceSoon": {
+      "en": "Licence details coming soon",
+      "te": "లైసెన్స్ వివరాలు త్వరలో"
+    },
+    "notFound": {
+      "en": "Page not found",
+      "te": "పేజీ కనబడలేదు"
+    },
+    "goHome": {
+      "en": "Go to home page",
+      "te": "హోమ్ పేజీకి వెళ్లండి"
+    }
+  }
+}

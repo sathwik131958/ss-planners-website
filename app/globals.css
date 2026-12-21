@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand colours. Orange and teal are decorative; the darker shades carry text (contrast). */
+  --color-orange: #f26a21;
+  --color-orange-dark: #b84a0c;
+  --color-orange-tint: #fef0e8;
+  --color-navy: #1b3a6b;
+  --color-navy-dark: #10264a;
+  --color-teal: #2fb5a8;
+  --color-teal-dark: #146b63;
+  --color-teal-tint: #e5f6f4;
+  --color-paper: #f7fafc;
+  --color-ink: #16243b;
+  --color-muted: #4b5a73;
+  --color-line: #d9e2ee;
+}
+
+@theme inline {
+  --font-sans: var(--font-latin), var(--font-telugu), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+/* Telugu vowel signs need more vertical room and no tight tracking. */
+html[lang="te"] body {
+  line-height: 1.8;
+}
+html[lang="te"] :is(h1, h2, h3) {
+  line-height: 1.45;
+  letter-spacing: normal;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-orange-dark);
+  outline-offset: 2px;
+}
+.on-dark :focus-visible {
+  outline-color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+  }
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg px-5 py-2 text-center font-semibold transition-colors;
+  }
+  .btn-primary {
+    @apply bg-orange-dark text-white hover:bg-navy;
+  }
+  .btn-secondary {
+    @apply border-2 border-navy bg-white text-navy hover:bg-navy hover:text-white;
+  }
+  .btn-whatsapp {
+    @apply bg-teal text-navy-dark hover:bg-teal-tint;
+  }
+  .card {
+    @apply rounded-xl border border-line bg-white p-5;
+  }
+  .field {
+    @apply mt-1 block min-h-12 w-full rounded-lg border border-muted/60 bg-white px-3 text-base text-ink;
+  }
+  .chip {
+    @apply inline-flex items-center rounded-full px-3 py-1 text-sm font-semibold;
+  }
+  /* A surveyor's dimension line: the site's one recurring motif. */
+  .dimension {
+    height: 10px;
+    width: 7rem;
+    background:
+      linear-gradient(var(--color-orange), var(--color-orange)) left / 2px 10px no-repeat,
+      linear-gradient(var(--color-orange), var(--color-orange)) right / 2px 10px no-repeat,
+      linear-gradient(var(--color-orange), var(--color-orange)) center / 100% 2px no-repeat;
+  }
+}
