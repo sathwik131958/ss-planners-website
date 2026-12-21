@@ -1,0 +1,419 @@
+[
+  {
+    "id": "basic",
+    "name": {
+      "en": "Basic",
+      "te": "బేసిక్"
+    },
+    "ratePerSqft": 1800,
+    "highlight": false,
+    "inclusions": [
+      {
+        "en": "Building plan and structural drawings",
+        "te": "ఇంటి ప్లాన్, స్ట్రక్చరల్ డ్రాయింగ్స్"
+      },
+      {
+        "en": "All materials and labour for the house",
+        "te": "ఇంటికి కావలసిన మొత్తం సామగ్రి, కూలీ"
+      },
+      {
+        "en": "RCC frame structure with slab",
+        "te": "స్లాబ్‌తో RCC పిల్లర్ల నిర్మాణం"
+      },
+      {
+        "en": "Ceramic tile flooring",
+        "te": "సిరామిక్ టైల్స్ ఫ్లోరింగ్"
+      },
+      {
+        "en": "Standard electrical points and bathroom fittings",
+        "te": "సాధారణ ఎలక్ట్రికల్ పాయింట్లు, బాత్రూమ్ ఫిట్టింగ్స్"
+      },
+      {
+        "en": "Putty, primer and paint inside and outside",
+        "te": "లోపల, బయట పుట్టీ, ప్రైమర్, పెయింట్"
+      }
+    ],
+    "exclusions": [
+      {
+        "en": "Compound wall and main gate",
+        "te": "ప్రహరీ గోడ, మెయిన్ గేట్"
+      },
+      {
+        "en": "Borewell, motor and water tank (sump)",
+        "te": "బోరు, మోటార్, నీటి సంపు"
+      },
+      {
+        "en": "Plan approval fees, LRS charges and government taxes",
+        "te": "ప్లాన్ అనుమతి ఫీజులు, LRS చార్జీలు, ప్రభుత్వ పన్నులు"
+      },
+      {
+        "en": "Electricity and water connection charges",
+        "te": "కరెంట్, నీటి కనెక్షన్ చార్జీలు"
+      },
+      {
+        "en": "Soil filling or extra-deep foundation for weak soil",
+        "te": "మట్టి నింపడం లేదా బలహీన నేలలో లోతైన పునాది"
+      },
+      {
+        "en": "Modular kitchen, wardrobes and false ceiling",
+        "te": "మాడ్యులర్ కిచెన్, వార్డ్‌రోబ్‌లు, ఫాల్స్ సీలింగ్"
+      }
+    ],
+    "materials": [
+      {
+        "item": {
+          "en": "Cement",
+          "te": "సిమెంట్"
+        },
+        "brand": "UltraTech / Bharathi",
+        "grade": "PPC"
+      },
+      {
+        "item": {
+          "en": "Steel",
+          "te": "స్టీల్"
+        },
+        "brand": "Vizag Steel or equivalent",
+        "grade": "Fe 500"
+      },
+      {
+        "item": {
+          "en": "Bricks / blocks",
+          "te": "ఇటుకలు / బ్లాకులు"
+        },
+        "brand": "Local red brick / fly-ash brick",
+        "grade": "First class"
+      },
+      {
+        "item": {
+          "en": "Sand",
+          "te": "ఇసుక"
+        },
+        "brand": "River sand / M-sand",
+        "grade": "Screened"
+      },
+      {
+        "item": {
+          "en": "Flooring",
+          "te": "ఫ్లోరింగ్"
+        },
+        "brand": "Somany or equivalent",
+        "grade": "Ceramic 2×2 ft"
+      },
+      {
+        "item": {
+          "en": "Doors and windows",
+          "te": "తలుపులు, కిటికీలు"
+        },
+        "brand": "Flush doors, aluminium windows",
+        "grade": "Standard"
+      },
+      {
+        "item": {
+          "en": "Electrical",
+          "te": "ఎలక్ట్రికల్"
+        },
+        "brand": "Anchor, Finolex wire",
+        "grade": "ISI marked"
+      },
+      {
+        "item": {
+          "en": "Plumbing",
+          "te": "ప్లంబింగ్"
+        },
+        "brand": "Ashirvad pipes, Parryware",
+        "grade": "Standard"
+      },
+      {
+        "item": {
+          "en": "Paint",
+          "te": "పెయింట్"
+        },
+        "brand": "Asian Paints Tractor",
+        "grade": "Emulsion"
+      }
+    ]
+  },
+  {
+    "id": "standard",
+    "name": {
+      "en": "Standard",
+      "te": "స్టాండర్డ్"
+    },
+    "ratePerSqft": 2000,
+    "highlight": true,
+    "inclusions": [
+      {
+        "en": "Building plan and structural drawings",
+        "te": "ఇంటి ప్లాన్, స్ట్రక్చరల్ డ్రాయింగ్స్"
+      },
+      {
+        "en": "All materials and labour for the house",
+        "te": "ఇంటికి కావలసిన మొత్తం సామగ్రి, కూలీ"
+      },
+      {
+        "en": "RCC frame structure with slab",
+        "te": "స్లాబ్‌తో RCC పిల్లర్ల నిర్మాణం"
+      },
+      {
+        "en": "Vitrified tile flooring",
+        "te": "విట్రిఫైడ్ టైల్స్ ఫ్లోరింగ్"
+      },
+      {
+        "en": "Teak-wood main door and UPVC windows",
+        "te": "టేకు మెయిన్ డోర్, UPVC కిటికీలు"
+      },
+      {
+        "en": "Branded switches and bathroom fittings",
+        "te": "బ్రాండెడ్ స్విచ్‌లు, బాత్రూమ్ ఫిట్టింగ్స్"
+      },
+      {
+        "en": "Kitchen granite platform with sink",
+        "te": "సింక్‌తో గ్రానైట్ కిచెన్ ప్లాట్‌ఫాం"
+      }
+    ],
+    "exclusions": [
+      {
+        "en": "Compound wall and main gate",
+        "te": "ప్రహరీ గోడ, మెయిన్ గేట్"
+      },
+      {
+        "en": "Borewell, motor and water tank (sump)",
+        "te": "బోరు, మోటార్, నీటి సంపు"
+      },
+      {
+        "en": "Plan approval fees, LRS charges and government taxes",
+        "te": "ప్లాన్ అనుమతి ఫీజులు, LRS చార్జీలు, ప్రభుత్వ పన్నులు"
+      },
+      {
+        "en": "Electricity and water connection charges",
+        "te": "కరెంట్, నీటి కనెక్షన్ చార్జీలు"
+      },
+      {
+        "en": "Soil filling or extra-deep foundation for weak soil",
+        "te": "మట్టి నింపడం లేదా బలహీన నేలలో లోతైన పునాది"
+      },
+      {
+        "en": "Modular kitchen, wardrobes and false ceiling",
+        "te": "మాడ్యులర్ కిచెన్, వార్డ్‌రోబ్‌లు, ఫాల్స్ సీలింగ్"
+      }
+    ],
+    "materials": [
+      {
+        "item": {
+          "en": "Cement",
+          "te": "సిమెంట్"
+        },
+        "brand": "UltraTech",
+        "grade": "PPC / OPC 53"
+      },
+      {
+        "item": {
+          "en": "Steel",
+          "te": "స్టీల్"
+        },
+        "brand": "Vizag Steel / TATA Tiscon",
+        "grade": "Fe 550"
+      },
+      {
+        "item": {
+          "en": "Bricks / blocks",
+          "te": "ఇటుకలు / బ్లాకులు"
+        },
+        "brand": "Red brick / AAC block",
+        "grade": "First class"
+      },
+      {
+        "item": {
+          "en": "Sand",
+          "te": "ఇసుక"
+        },
+        "brand": "River sand / M-sand",
+        "grade": "Screened and washed"
+      },
+      {
+        "item": {
+          "en": "Flooring",
+          "te": "ఫ్లోరింగ్"
+        },
+        "brand": "Kajaria",
+        "grade": "Vitrified 2×4 ft"
+      },
+      {
+        "item": {
+          "en": "Doors and windows",
+          "te": "తలుపులు, కిటికీలు"
+        },
+        "brand": "Teak main door, UPVC windows",
+        "grade": "Premium ply inner doors"
+      },
+      {
+        "item": {
+          "en": "Electrical",
+          "te": "ఎలక్ట్రికల్"
+        },
+        "brand": "Legrand, Finolex wire",
+        "grade": "FR grade"
+      },
+      {
+        "item": {
+          "en": "Plumbing",
+          "te": "ప్లంబింగ్"
+        },
+        "brand": "Ashirvad CPVC, Hindware",
+        "grade": "Mid range"
+      },
+      {
+        "item": {
+          "en": "Paint",
+          "te": "పెయింట్"
+        },
+        "brand": "Asian Paints Apcolite",
+        "grade": "Premium emulsion"
+      }
+    ]
+  },
+  {
+    "id": "premium",
+    "name": {
+      "en": "Premium",
+      "te": "ప్రీమియం"
+    },
+    "ratePerSqft": 2400,
+    "highlight": false,
+    "inclusions": [
+      {
+        "en": "Building plan and structural drawings",
+        "te": "ఇంటి ప్లాన్, స్ట్రక్చరల్ డ్రాయింగ్స్"
+      },
+      {
+        "en": "All materials and labour for the house",
+        "te": "ఇంటికి కావలసిన మొత్తం సామగ్రి, కూలీ"
+      },
+      {
+        "en": "RCC frame structure with slab",
+        "te": "స్లాబ్‌తో RCC పిల్లర్ల నిర్మాణం"
+      },
+      {
+        "en": "Large vitrified tiles and granite staircase",
+        "te": "పెద్ద విట్రిఫైడ్ టైల్స్, గ్రానైట్ మెట్లు"
+      },
+      {
+        "en": "Teak doors and UPVC windows with mesh",
+        "te": "టేకు తలుపులు, జాలీతో UPVC కిటికీలు"
+      },
+      {
+        "en": "Premium switches and bathroom fittings",
+        "te": "ప్రీమియం స్విచ్‌లు, బాత్రూమ్ ఫిట్టింగ్స్"
+      },
+      {
+        "en": "False ceiling in the hall",
+        "te": "హాల్‌లో ఫాల్స్ సీలింగ్"
+      },
+      {
+        "en": "Front elevation design",
+        "te": "ముందు భాగం ఎలివేషన్ డిజైన్"
+      }
+    ],
+    "exclusions": [
+      {
+        "en": "Compound wall and main gate",
+        "te": "ప్రహరీ గోడ, మెయిన్ గేట్"
+      },
+      {
+        "en": "Borewell, motor and water tank (sump)",
+        "te": "బోరు, మోటార్, నీటి సంపు"
+      },
+      {
+        "en": "Plan approval fees, LRS charges and government taxes",
+        "te": "ప్లాన్ అనుమతి ఫీజులు, LRS చార్జీలు, ప్రభుత్వ పన్నులు"
+      },
+      {
+        "en": "Electricity and water connection charges",
+        "te": "కరెంట్, నీటి కనెక్షన్ చార్జీలు"
+      },
+      {
+        "en": "Soil filling or extra-deep foundation for weak soil",
+        "te": "మట్టి నింపడం లేదా బలహీన నేలలో లోతైన పునాది"
+      },
+      {
+        "en": "Modular kitchen and wardrobes",
+        "te": "మాడ్యులర్ కిచెన్, వార్డ్‌రోబ్‌లు"
+      }
+    ],
+    "materials": [
+      {
+        "item": {
+          "en": "Cement",
+          "te": "సిమెంట్"
+        },
+        "brand": "UltraTech",
+        "grade": "OPC 53 / PPC"
+      },
+      {
+        "item": {
+          "en": "Steel",
+          "te": "స్టీల్"
+        },
+        "brand": "TATA Tiscon",
+        "grade": "Fe 550D"
+      },
+      {
+        "item": {
+          "en": "Bricks / blocks",
+          "te": "ఇటుకలు / బ్లాకులు"
+        },
+        "brand": "Wire-cut brick / AAC block",
+        "grade": "First class"
+      },
+      {
+        "item": {
+          "en": "Sand",
+          "te": "ఇసుక"
+        },
+        "brand": "River sand / M-sand",
+        "grade": "Double screened"
+      },
+      {
+        "item": {
+          "en": "Flooring",
+          "te": "ఫ్లోరింగ్"
+        },
+        "brand": "Kajaria / Somany",
+        "grade": "Vitrified 4×2 ft, granite"
+      },
+      {
+        "item": {
+          "en": "Doors and windows",
+          "te": "తలుపులు, కిటికీలు"
+        },
+        "brand": "Teak doors, UPVC windows",
+        "grade": "Premium"
+      },
+      {
+        "item": {
+          "en": "Electrical",
+          "te": "ఎలక్ట్రికల్"
+        },
+        "brand": "Schneider, Polycab wire",
+        "grade": "FRLS grade"
+      },
+      {
+        "item": {
+          "en": "Plumbing",
+          "te": "ప్లంబింగ్"
+        },
+        "brand": "Astral pipes, Jaquar",
+        "grade": "Premium"
+      },
+      {
+        "item": {
+          "en": "Paint",
+          "te": "పెయింట్"
+        },
+        "brand": "Asian Paints Royale",
+        "grade": "Luxury emulsion"
+      }
+    ]
+  }
+]

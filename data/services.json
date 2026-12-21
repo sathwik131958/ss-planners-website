@@ -1,0 +1,151 @@
+[
+  {
+    "id": "construction",
+    "title": {
+      "en": "House construction",
+      "te": "ఇంటి నిర్మాణం"
+    },
+    "summary": {
+      "en": "Design and build with materials and labour included, at a per square foot price agreed in advance.",
+      "te": "డిజైన్ నుండి నిర్మాణం వరకు, సామగ్రి, కూలీతో సహా, ముందే నిర్ణయించిన చదరపు అడుగు ధరకు."
+    },
+    "steps": [
+      {
+        "en": "Tell us your plot, budget and needs",
+        "te": "మీ స్థలం, బడ్జెట్, అవసరాలు చెప్పండి"
+      },
+      {
+        "en": "We visit the site and finalise plan and package",
+        "te": "స్థలం చూసి ప్లాన్, ప్యాకేజీ ఖరారు చేస్తాం"
+      },
+      {
+        "en": "Written agreement with price, stages and timeline",
+        "te": "ధర, దశలు, గడువుతో రాతపూర్వక ఒప్పందం"
+      },
+      {
+        "en": "Build, with daily updates until handover",
+        "te": "అప్పగించే వరకు రోజువారీ అప్‌డేట్లతో నిర్మాణం"
+      }
+    ],
+    "cta": {
+      "en": "Discuss my house",
+      "te": "నా ఇంటి గురించి మాట్లాడండి"
+    }
+  },
+  {
+    "id": "building-plans",
+    "title": {
+      "en": "Building plans",
+      "te": "ఇంటి ప్లాన్లు"
+    },
+    "summary": {
+      "en": "Floor plans and drawings suited to your plot, family and Vastu preferences.",
+      "te": "మీ స్థలం, కుటుంబం, వాస్తు ప్రకారం ఫ్లోర్ ప్లాన్లు, డ్రాయింగ్స్."
+    },
+    "steps": [
+      {
+        "en": "Share plot size, facing and rooms needed",
+        "te": "స్థలం కొలతలు, దిశ, కావలసిన గదులు చెప్పండి"
+      },
+      {
+        "en": "We prepare a first layout",
+        "te": "మొదటి ప్లాన్ తయారు చేస్తాం"
+      },
+      {
+        "en": "Revise until it suits you",
+        "te": "మీకు నచ్చే వరకు మార్పులు చేస్తాం"
+      }
+    ],
+    "cta": {
+      "en": "Get a plan made",
+      "te": "ప్లాన్ గీయించుకోండి"
+    }
+  },
+  {
+    "id": "lrs-layouts",
+    "title": {
+      "en": "LRS and layouts",
+      "te": "LRS, లేఅవుట్లు"
+    },
+    "summary": {
+      "en": "Help with layout drawings and Layout Regularisation Scheme (LRS) applications.",
+      "te": "లేఅవుట్ డ్రాయింగ్స్, లేఅవుట్ రెగ్యులరైజేషన్ (LRS) దరఖాస్తులలో సహాయం."
+    },
+    "steps": [
+      {
+        "en": "Check your plot documents",
+        "te": "మీ స్థలం పత్రాలు పరిశీలిస్తాం"
+      },
+      {
+        "en": "Measure the plot and prepare the drawing",
+        "te": "స్థలం కొలిచి డ్రాయింగ్ తయారు చేస్తాం"
+      },
+      {
+        "en": "Help file the application and follow up",
+        "te": "దరఖాస్తు చేయడంలో, తర్వాతి పనుల్లో సహాయం చేస్తాం"
+      }
+    ],
+    "cta": {
+      "en": "Ask about LRS",
+      "te": "LRS గురించి అడగండి"
+    }
+  },
+  {
+    "id": "approvals",
+    "title": {
+      "en": "Municipality and panchayat plan approvals",
+      "te": "మున్సిపాలిటీ, గ్రామ పంచాయతీ ప్లాన్ అనుమతులు"
+    },
+    "summary": {
+      "en": "Approval drawings and paperwork for building permission.",
+      "te": "ఇంటి నిర్మాణ అనుమతికి డ్రాయింగ్స్, పత్రాలు."
+    },
+    "steps": [
+      {
+        "en": "Collect the required documents",
+        "te": "కావలసిన పత్రాలు సేకరిస్తాం"
+      },
+      {
+        "en": "Prepare the drawing to local rules",
+        "te": "స్థానిక నిబంధనల ప్రకారం డ్రాయింగ్ తయారు చేస్తాం"
+      },
+      {
+        "en": "Submit and follow up with the office",
+        "te": "దరఖాస్తు చేసి కార్యాలయంలో ఫాలో అప్ చేస్తాం"
+      }
+    ],
+    "cta": {
+      "en": "Ask about approvals",
+      "te": "అనుమతుల గురించి అడగండి"
+    }
+  },
+  {
+    "id": "land-survey",
+    "title": {
+      "en": "Land survey and measurement",
+      "te": "భూమి సర్వే, కొలతలు"
+    },
+    "summary": {
+      "en": "Licensed surveyor for plot measurement, boundary marking and area calculation.",
+      "te": "స్థలం కొలత, హద్దుల గుర్తింపు, విస్తీర్ణం లెక్కకు లైసెన్స్ పొందిన సర్వేయర్."
+    },
+    "steps": [
+      {
+        "en": "Share location and documents",
+        "te": "స్థలం చిరునామా, పత్రాలు పంపండి"
+      },
+      {
+        "en": "Site measurement on an agreed date",
+        "te": "నిర్ణయించిన రోజు స్థలంలో కొలతలు"
+      },
+      {
+        "en": "Receive a sketch with measurements",
+        "te": "కొలతలతో స్కెచ్ అందుకోండి"
+      }
+    ],
+    "cta": {
+      "en": "Book a survey",
+      "te": "సర్వే బుక్ చేయండి"
+    }
+  }
+]

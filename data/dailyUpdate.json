@@ -1,0 +1,56 @@
+[
+  {
+    "date": "2026-12-18",
+    "project": {
+      "en": "Sample site, Parkal",
+      "te": "నమూనా సైట్, పరకాల"
+    },
+    "time": "18:30",
+    "workDone": [
+      {
+        "en": "Slab steel tying completed",
+        "te": "స్లాబ్ స్టీల్ కట్టడం పూర్తయింది"
+      },
+      {
+        "en": "Electrical pipes laid in slab",
+        "te": "స్లాబ్‌లో ఎలక్ట్రికల్ పైపులు వేశాం"
+      }
+    ],
+    "labourCount": 9,
+    "photos": [
+      "2026-12-18-1.jpg",
+      "2026-12-18-2.jpg"
+    ],
+    "nextPlan": {
+      "en": "Check steel and level, then slab concrete from 8 am",
+      "te": "స్టీల్, లెవెల్ తనిఖీ చేసి ఉదయం 8 నుండి స్లాబ్ కాంక్రీట్"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "project": {
+      "en": "Sample site, Parkal",
+      "te": "నమూనా సైట్, పరకాల"
+    },
+    "time": "19:10",
+    "workDone": [
+      {
+        "en": "Slab concrete completed",
+        "te": "స్లాబ్ కాంక్రీట్ పూర్తయింది"
+      },
+      {
+        "en": "Surface levelled and covered for curing",
+        "te": "లెవెల్ చేసి క్యూరింగ్ కోసం కప్పాం"
+      }
+    ],
+    "labourCount": 16,
+    "photos": [
+      "2026-12-19-1.jpg",
+      "2026-12-19-2.jpg"
+    ],
+    "nextPlan": {
+      "en": "Start curing: build water bunds on the slab",
+      "te": "క్యూరింగ్ మొదలు: స్లాబ్‌పై నీటి గట్లు కడతాం"
+    }
+  }
+]

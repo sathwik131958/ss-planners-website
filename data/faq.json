@@ -1,0 +1,132 @@
+[
+  {
+    "question": {
+      "en": "What if the work is delayed?",
+      "te": "పని ఆలస్యమైతే ఏమవుతుంది?"
+    },
+    "answer": {
+      "en": "The agreement states stage-wise dates. If something slips, such as rain or material supply, we tell you the reason and the new date as soon as we know.",
+      "te": "ఒప్పందంలో దశల వారీగా తేదీలు ఉంటాయి. వర్షం, సామగ్రి సరఫరా వంటి కారణాల వల్ల ఆలస్యమైతే, కారణం, కొత్త తేదీ వెంటనే చెబుతాం."
+    }
+  },
+  {
+    "question": {
+      "en": "Are there hidden charges?",
+      "te": "దాచిన ఖర్చులు ఉంటాయా?"
+    },
+    "answer": {
+      "en": "Each package lists what is included and what costs extra. Anything you add later is priced and agreed in writing before the work is done.",
+      "te": "ప్రతి ప్యాకేజీలో ఏమి ఉంటుంది, దేనికి అదనం అని రాసి ఉంటుంది. తర్వాత మీరు ఏదైనా జోడిస్తే, పని చేసే ముందు ధర రాతపూర్వకంగా నిర్ణయిస్తాం."
+    }
+  },
+  {
+    "question": {
+      "en": "Is the estimate my final price?",
+      "te": "అంచనాలో చూపినదే తుది ధరా?"
+    },
+    "answer": {
+      "en": "No. It is an indicative range. The final quote is given after a site visit, once the plan, soil and package are clear.",
+      "te": "కాదు. అది సుమారు అంచనా. స్థలం చూసి ప్లాన్, నేల, ప్యాకేజీ స్పష్టమైన తర్వాత తుది ధర ఇస్తాం."
+    }
+  },
+  {
+    "question": {
+      "en": "Do you get the plan approval?",
+      "te": "ప్లాన్ అనుమతి మీరే తీసుకుంటారా?"
+    },
+    "answer": {
+      "en": "We prepare the drawings and help with municipality or gram panchayat permission. Government fees are paid separately.",
+      "te": "డ్రాయింగ్స్ మేము తయారు చేసి, మున్సిపాలిటీ లేదా పంచాయతీ అనుమతిలో సహాయం చేస్తాం. ప్రభుత్వ ఫీజులు విడిగా చెల్లించాలి."
+    }
+  },
+  {
+    "question": {
+      "en": "What is LRS and do I need it?",
+      "te": "LRS అంటే ఏమిటి? నాకు అవసరమా?"
+    },
+    "answer": {
+      "en": "LRS is the Layout Regularisation Scheme for plots in layouts that were not approved. Bring your documents and we will check whether it applies.",
+      "te": "అనుమతి లేని లేఅవుట్‌లలోని స్థలాలను క్రమబద్ధీకరించే పథకం LRS. మీ పత్రాలు తీసుకురండి, మీకు వర్తిస్తుందో లేదో చూస్తాం."
+    }
+  },
+  {
+    "question": {
+      "en": "Can you build according to Vastu?",
+      "te": "వాస్తు ప్రకారం కడతారా?"
+    },
+    "answer": {
+      "en": "Yes. We can plan the entrance, kitchen, pooja room and bedrooms according to Vastu. Tell us your preferences at the planning stage.",
+      "te": "అవును. ప్రధాన ద్వారం, వంటగది, పూజ గది, పడకగదులు వాస్తు ప్రకారం ప్లాన్ చేస్తాం. మీ ఇష్టాలు ప్లాన్ దశలోనే చెప్పండి."
+    }
+  },
+  {
+    "question": {
+      "en": "Can I take a bank loan?",
+      "te": "బ్యాంక్ లోన్ తీసుకోవచ్చా?"
+    },
+    "answer": {
+      "en": "Yes. We can give the estimate and approval drawings that banks usually ask for. The loan decision rests with the bank.",
+      "te": "తీసుకోవచ్చు. బ్యాంకులు సాధారణంగా అడిగే అంచనా, అనుమతి డ్రాయింగ్స్ ఇస్తాం. లోన్ ఇవ్వడం బ్యాంక్ నిర్ణయం."
+    }
+  },
+  {
+    "question": {
+      "en": "Which materials do you use?",
+      "te": "ఏ సామగ్రి వాడతారు?"
+    },
+    "answer": {
+      "en": "The brands and grades for each package are listed on the Packages page. A substitute is used only after you agree.",
+      "te": "ప్రతి ప్యాకేజీలో వాడే బ్రాండ్లు, గ్రేడ్లు ప్యాకేజీల పేజీలో ఉన్నాయి. మీ అంగీకారం లేకుండా వేరేది వాడం."
+    }
+  },
+  {
+    "question": {
+      "en": "Can I buy some materials myself?",
+      "te": "కొంత సామగ్రి నేనే కొనవచ్చా?"
+    },
+    "answer": {
+      "en": "Discuss this before signing. We will say what is possible and how the price changes.",
+      "te": "ఒప్పందానికి ముందే మాట్లాడండి. ఏది సాధ్యం, ధర ఎలా మారుతుంది అని చెబుతాం."
+    }
+  },
+  {
+    "question": {
+      "en": "Is there a warranty?",
+      "te": "వారంటీ ఉందా?"
+    },
+    "answer": {
+      "en": "Yes. Warranty terms are written into the agreement. Sample terms are on the Process page.",
+      "te": "ఉంది. వారంటీ షరతులు ఒప్పందంలో రాస్తాం. నమూనా షరతులు పని విధానం పేజీలో ఉన్నాయి."
+    }
+  },
+  {
+    "question": {
+      "en": "How do I pay?",
+      "te": "డబ్బు ఎలా చెల్లించాలి?"
+    },
+    "answer": {
+      "en": "In stages, as the work is completed. The stages and percentages are agreed before work starts.",
+      "te": "పని పూర్తయ్యే కొద్దీ దశల వారీగా. దశలు, శాతాలు పని మొదలయ్యే ముందే నిర్ణయిస్తాం."
+    }
+  },
+  {
+    "question": {
+      "en": "I live in another city. How will I follow the work?",
+      "te": "నేను వేరే ఊళ్లో ఉంటాను. పని ఎలా తెలుస్తుంది?"
+    },
+    "answer": {
+      "en": "You receive a daily update with work done, labour count, photos and the next day's plan.",
+      "te": "చేసిన పని, కూలీల సంఖ్య, ఫోటోలు, రేపటి ప్లాన్‌తో ప్రతిరోజూ అప్‌డేట్ పంపుతాం."
+    }
+  },
+  {
+    "question": {
+      "en": "Do you only do survey or plan work?",
+      "te": "కేవలం సర్వే లేదా ప్లాన్ పని కూడా చేస్తారా?"
+    },
+    "answer": {
+      "en": "Yes. Land survey, building plans, LRS and approvals can be taken up without construction.",
+      "te": "అవును. నిర్మాణం లేకుండా భూమి సర్వే, ఇంటి ప్లాన్, LRS, అనుమతుల పనులు కూడా చేస్తాం."
+    }
+  }
+]

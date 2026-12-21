@@ -1,0 +1,237 @@
+{
+  "stages": [
+    {
+      "title": {
+        "en": "Survey, plan and approval",
+        "te": "సర్వే, ప్లాన్, అనుమతి"
+      },
+      "description": {
+        "en": "We measure the plot, finalise the plan and apply for permission.",
+        "te": "స్థలం కొలిచి, ప్లాన్ ఖరారు చేసి, అనుమతికి దరఖాస్తు చేస్తాం."
+      },
+      "checks": [
+        {
+          "en": "Plot boundaries measured and marked",
+          "te": "స్థలం హద్దులు కొలిచి గుర్తించడం"
+        },
+        {
+          "en": "Plan signed by you before work starts",
+          "te": "పని మొదలయ్యే ముందు ప్లాన్‌పై మీ ఆమోదం"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Excavation and foundation",
+        "te": "తవ్వకం, పునాది"
+      },
+      "description": {
+        "en": "Pits, footings and columns up to ground level.",
+        "te": "గుంతలు, ఫుటింగ్స్, నేల మట్టం వరకు పిల్లర్లు."
+      },
+      "checks": [
+        {
+          "en": "Soil and depth checked before concrete",
+          "te": "కాంక్రీట్ ముందు నేల, లోతు తనిఖీ"
+        },
+        {
+          "en": "Footing steel checked against the drawing",
+          "te": "డ్రాయింగ్ ప్రకారం ఫుటింగ్ స్టీల్ తనిఖీ"
+        },
+        {
+          "en": "Anti-termite treatment",
+          "te": "చెదల నివారణ మందు"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Plinth",
+        "te": "ప్లింత్"
+      },
+      "description": {
+        "en": "Plinth beam, filling and damp protection.",
+        "te": "ప్లింత్ బీమ్, మట్టి నింపడం, తేమ రక్షణ."
+      },
+      "checks": [
+        {
+          "en": "Plinth level and diagonals checked",
+          "te": "ప్లింత్ లెవెల్, మూలల కొలత తనిఖీ"
+        },
+        {
+          "en": "Filling compacted in layers",
+          "te": "పొరలుగా మట్టి గట్టిపరచడం"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Columns and slab",
+        "te": "పిల్లర్లు, స్లాబ్"
+      },
+      "description": {
+        "en": "RCC columns, beams and roof slab.",
+        "te": "RCC పిల్లర్లు, బీమ్‌లు, పై స్లాబ్."
+      },
+      "checks": [
+        {
+          "en": "Slab level and steel spacing checked before casting",
+          "te": "స్లాబ్ పోసే ముందు లెవెల్, స్టీల్ దూరం తనిఖీ"
+        },
+        {
+          "en": "Slab kept wet (curing) for at least 10 days",
+          "te": "స్లాబ్‌కు కనీసం 10 రోజులు నీళ్లు పట్టడం (క్యూరింగ్)"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Brickwork",
+        "te": "ఇటుక పని"
+      },
+      "description": {
+        "en": "Walls, lintels and door and window openings.",
+        "te": "గోడలు, లింటెల్స్, తలుపు, కిటికీ ఖాళీలు."
+      },
+      "checks": [
+        {
+          "en": "Wall alignment checked with plumb line",
+          "te": "తూకంతో గోడల నిలువు తనిఖీ"
+        },
+        {
+          "en": "Brickwork cured for at least 7 days",
+          "te": "ఇటుక పనికి కనీసం 7 రోజులు క్యూరింగ్"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Plumbing, electrical and plastering",
+        "te": "ప్లంబింగ్, ఎలక్ట్రికల్, ప్లాస్టరింగ్"
+      },
+      "description": {
+        "en": "Hidden pipes and wires first, then plaster.",
+        "te": "ముందు లోపలి పైపులు, వైర్లు, తర్వాత ప్లాస్టర్."
+      },
+      "checks": [
+        {
+          "en": "Plumbing pressure test before plastering",
+          "te": "ప్లాస్టరింగ్ ముందు ప్లంబింగ్ ప్రెజర్ టెస్ట్"
+        },
+        {
+          "en": "Electrical earthing test",
+          "te": "ఎలక్ట్రికల్ ఎర్తింగ్ టెస్ట్"
+        },
+        {
+          "en": "Bathroom and terrace water-leak test",
+          "te": "బాత్రూమ్, డాబా నీటి లీకేజీ పరీక్ష"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Flooring, painting and handover",
+        "te": "ఫ్లోరింగ్, పెయింటింగ్, అప్పగింత"
+      },
+      "description": {
+        "en": "Finishing work and a joint inspection with you.",
+        "te": "ఫినిషింగ్ పనులు, మీతో కలిసి తనిఖీ."
+      },
+      "checks": [
+        {
+          "en": "Floor slope and hollow tiles checked",
+          "te": "ఫ్లోర్ వాలు, ఖాళీ శబ్దం వచ్చే టైల్స్ తనిఖీ"
+        },
+        {
+          "en": "Every switch, tap and door tested with you",
+          "te": "ప్రతి స్విచ్, కొళాయి, తలుపు మీతో కలిసి పరీక్ష"
+        }
+      ]
+    }
+  ],
+  "paymentStages": [
+    {
+      "label": {
+        "en": "Agreement and drawings",
+        "te": "ఒప్పందం, డ్రాయింగ్స్"
+      },
+      "percent": 10
+    },
+    {
+      "label": {
+        "en": "Foundation complete",
+        "te": "పునాది పూర్తి"
+      },
+      "percent": 15
+    },
+    {
+      "label": {
+        "en": "Plinth and columns",
+        "te": "ప్లింత్, పిల్లర్లు"
+      },
+      "percent": 15
+    },
+    {
+      "label": {
+        "en": "Slab complete",
+        "te": "స్లాబ్ పూర్తి"
+      },
+      "percent": 25
+    },
+    {
+      "label": {
+        "en": "Brickwork and plastering",
+        "te": "ఇటుక పని, ప్లాస్టరింగ్"
+      },
+      "percent": 20
+    },
+    {
+      "label": {
+        "en": "Flooring and fittings",
+        "te": "ఫ్లోరింగ్, ఫిట్టింగ్స్"
+      },
+      "percent": 10
+    },
+    {
+      "label": {
+        "en": "Handover",
+        "te": "అప్పగింత"
+      },
+      "percent": 5
+    }
+  ],
+  "approvals": [
+    {
+      "en": "Building permission from the municipality or gram panchayat",
+      "te": "మున్సిపాలిటీ లేదా గ్రామ పంచాయతీ నుండి నిర్మాణ అనుమతి"
+    },
+    {
+      "en": "LRS, where the plot is in an unapproved layout",
+      "te": "అనుమతి లేని లేఅవుట్‌లోని స్థలానికి LRS"
+    },
+    {
+      "en": "Electricity and water connection applications",
+      "te": "కరెంట్, నీటి కనెక్షన్ దరఖాస్తులు"
+    }
+  ],
+  "warranty": {
+    "intro": {
+      "en": "Sample warranty terms. The final terms are written into your agreement.",
+      "te": "ఇవి నమూనా వారంటీ షరతులు. తుది షరతులు మీ ఒప్పందంలో రాస్తాం."
+    },
+    "terms": [
+      {
+        "en": "Structure: 5 years",
+        "te": "ఇంటి స్ట్రక్చర్: 5 సంవత్సరాలు"
+      },
+      {
+        "en": "Waterproofing of bathrooms and terrace: 2 years",
+        "te": "బాత్రూమ్, డాబా వాటర్‌ప్రూఫింగ్: 2 సంవత్సరాలు"
+      },
+      {
+        "en": "Plumbing and electrical workmanship: 1 year",
+        "te": "ప్లంబింగ్, ఎలక్ట్రికల్ పనితనం: 1 సంవత్సరం"
+      }
+    ]
+  }
+}
