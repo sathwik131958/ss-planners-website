@@ -13,26 +13,26 @@
       "te": "పరకాల, హనుమకొండ, వరంగల్‌లో ఇంటి నిర్మాణం"
     },
     "description": {
-      "en": "Licensed surveyor and builder. Turnkey house construction with fixed per sq ft packages, building plans, LRS, approvals and land survey.",
-      "te": "లైసెన్స్ పొందిన సర్వేయర్, బిల్డర్. చదరపు అడుగు ప్యాకేజీలతో ఇంటి నిర్మాణం, ప్లాన్లు, LRS, అనుమతులు, భూమి సర్వే."
+      "en": "Licensed surveyor and builder. House construction with one per sq ft package, building plans, LRS, approvals and land survey.",
+      "te": "లైసెన్స్ పొందిన సర్వేయర్, బిల్డర్. చదరపు అడుగు ధరతో ఒక నిర్మాణ ప్యాకేజీ, ప్లాన్లు, LRS, అనుమతులు, భూమి సర్వే."
     }
   },
   "packages": {
     "title": {
-      "en": "Packages and prices",
-      "te": "ప్యాకేజీలు, ధరలు"
+      "en": "Construction Package & Product Quality",
+      "te": "Construction Package & Product Quality"
     },
     "intro": {
-      "en": "Three packages with a clear per square foot rate, what you get, which materials are used and what costs extra.",
-      "te": "చదరపు అడుగు ధర, ఏమి లభిస్తుంది, ఏ సామగ్రి వాడతాం, దేనికి అదనం: మూడు ప్యాకేజీలు."
+      "en": "One construction package with brochure specifications, allowances, extra-charge conditions and payment milestones.",
+      "te": "బ్రోచర్ స్పెసిఫికేషన్లు, అలవెన్సులు, అదనపు ఛార్జీలు, చెల్లింపు దశలతో ఒక నిర్మాణ ప్యాకేజీ."
     },
     "metaTitle": {
-      "en": "House construction packages and per sq ft rates",
-      "te": "ఇంటి నిర్మాణ ప్యాకేజీలు, చదరపు అడుగు ధరలు"
+      "en": "House construction package and per sq ft rate",
+      "te": "ఇంటి నిర్మాణ ప్యాకేజీ, చదరపు అడుగు ధర"
     },
     "description": {
-      "en": "Compare Basic, Standard and Premium house construction packages: rate per sq ft, inclusions, exclusions and material brands.",
-      "te": "బేసిక్, స్టాండర్డ్, ప్రీమియం ప్యాకేజీలు: చదరపు అడుగు ధర, ఉండేవి, అదనపు ఖర్చులు, సామగ్రి బ్రాండ్లు."
+      "en": "Construction package specifications, allowances and payment milestones from the supplied brochure.",
+      "te": "సరఫరా చేసిన బ్రోచర్‌లోని నిర్మాణ ప్యాకేజీ స్పెసిఫికేషన్లు, అలవెన్సులు, చెల్లింపు దశలు."
     }
   },
   "estimator": {
@@ -41,8 +41,8 @@
       "te": "ఇంటి ఖర్చు అంచనా"
     },
     "intro": {
-      "en": "Enter the built-up area, floors and package to see an indicative price range at once.",
-      "te": "నిర్మాణ విస్తీర్ణం, అంతస్తులు, ప్యాకేజీ ఎంచుకుంటే సుమారు ధర వెంటనే కనిపిస్తుంది."
+      "en": "Enter the total built-up area to see an indicative cost at ₹2,000–₹2,200 per sq ft.",
+      "te": "మొత్తం నిర్మాణ విస్తీర్ణం నమోదు చేసి, చదరపు అడుగుకు ₹2,000–₹2,200 ధరతో అంచనాను చూడండి."
     },
     "metaTitle": {
       "en": "House construction cost calculator",
@@ -121,8 +121,8 @@
       "te": "వాట్సాప్‌లో రోజువారీ సైట్ అప్‌డేట్లు"
     },
     "description": {
-      "en": "See a sample daily report: work done, labour count, photos and the plan for the next day.",
-      "te": "నమూనా రోజువారీ రిపోర్ట్: చేసిన పని, కూలీల సంఖ్య, ఫోటోలు, రేపటి ప్లాన్."
+      "en": "Project updates are shared directly with clients.",
+      "te": "ప్రాజెక్ట్ సమాచారం నేరుగా ఖాతాదారులతో పంచుకుంటాము."
     }
   },
   "team": {
@@ -131,16 +131,16 @@
       "te": "మీ ఇల్లు ఎవరు కడతారు"
     },
     "intro": {
-      "en": "Our own people, and the specialists we subcontract. We tell you which is which.",
-      "te": "మా సొంత బృందం, బయటి నిపుణులు. ఎవరు ఎవరో స్పష్టంగా చెబుతాం."
+      "en": "Meet the proprietor of SS Planners & Constructions.",
+      "te": "SS Planners & Constructions యజమానిని పరిచయం చేసుకోండి."
     },
     "metaTitle": {
       "en": "Our team",
       "te": "మా బృందం"
     },
     "description": {
-      "en": "The proprietor, site supervisor, in-house crew and subcontracted specialists.",
-      "te": "యజమాని, సైట్ సూపర్‌వైజర్, సొంత బృందం, బయటి నిపుణులు."
+      "en": "Meet the proprietor of SS Planners & Constructions.",
+      "te": "SS Planners & Constructions యజమానిని పరిచయం చేసుకోండి."
     }
   },
   "plans": {
@@ -149,16 +149,16 @@
       "te": "ఇంటి ప్లాన్ ఆలోచనలు"
     },
     "intro": {
-      "en": "Filter sample plans by plot size, facing, bedrooms and Vastu, then ask us to fit one to your plot.",
-      "te": "స్థలం పరిమాణం, ముఖం, పడకగదులు, వాస్తు ప్రకారం ప్లాన్లు చూసి, మీ స్థలానికి మార్చమని అడగండి."
+      "en": "Ask us about a plan for your plot.",
+      "te": "మీ స్థలానికి తగిన ప్రణాళిక గురించి మమ్మల్ని అడగండి."
     },
     "metaTitle": {
       "en": "House plans by plot size, facing and BHK",
       "te": "స్థలం, ముఖం, BHK ప్రకారం ఇంటి ప్లాన్లు"
     },
     "description": {
-      "en": "Sample house plans, including Vastu-based plans, for plots from 100 to 267 square yards.",
-      "te": "100 నుండి 267 చదరపు గజాల స్థలాలకు నమూనా ఇంటి ప్లాన్లు, వాస్తు ప్లాన్లతో సహా."
+      "en": "Contact us to discuss a house plan for your plot.",
+      "te": "మీ స్థలానికి తగిన ఇంటి ప్రణాళిక గురించి చర్చించడానికి మమ్మల్ని సంప్రదించండి."
     }
   },
   "faq": {

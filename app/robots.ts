@@ -6,7 +6,7 @@ export const dynamic = "force-static";
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: site.hideFromSearch ? { userAgent: "*", disallow: "/" } : { userAgent: "*", allow: "/" },
+    rules: site.hideFromSearch ? { userAgent: "*", disallow: "/" } : { userAgent: "*", allow: "/", disallow: ["/admin/", "/api/admin/"] },
     sitemap: `${siteUrl}/sitemap.xml`,
   };
 }

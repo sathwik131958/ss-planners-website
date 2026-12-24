@@ -12,10 +12,10 @@ export function StickyActions({ lang }: { lang: Lang }) {
 
   return (
     <>
-      <nav aria-label={c.quickActions} className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-3 border-t border-line bg-white pb-[env(safe-area-inset-bottom)] md:hidden">
-        <a href={telLink(primaryPhone)} className={`${item} text-navy`}><PhoneIcon />{c.call}</a>
+      <nav aria-label={c.quickActions} className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-3 border-t border-stroke bg-surface pb-[env(safe-area-inset-bottom)] md:hidden">
+        <a href={telLink(primaryPhone)} className={`${item} text-content`}><PhoneIcon />{c.call}</a>
         <a href={chat} target="_blank" rel="noopener" className={`${item} bg-teal text-navy-dark`}><ChatIcon />{c.whatsapp}</a>
-        <Link href={href(lang, "/estimator")} className={`${item} bg-orange-dark text-white`}><RupeeIcon />{c.getEstimate}</Link>
+        <Link href={href(lang, "/estimator")} className={`${item} bg-accent text-[var(--action-foreground)]`}><RupeeIcon />{c.getEstimate}</Link>
       </nav>
       {/* Wider screens get a floating WhatsApp button instead of the bar. */}
       <aside aria-label={c.quickActions} className="fixed bottom-5 right-5 z-50 hidden md:block">

@@ -1,25 +1,16 @@
-import rates from "@/data/rates.json";
 import type { Lang } from "./i18n";
-
-export type Floors = keyof typeof rates.floorFactor;
-export const floorOptions = Object.keys(rates.floorFactor) as Floors[];
-export const floorsCount = (floors: Floors) => floorOptions.indexOf(floors) + 1;
 
 export const MIN_AREA = 200;
 export const MAX_AREA = 20000;
+export const PACKAGE_RATE_MIN = 2000;
+export const PACKAGE_RATE_MAX = 2200;
 
 /** area is the total built-up area across all floors, in sq ft. */
-export function estimateRange(area: number, ratePerSqft: number, floors: Floors, rangePercent = rates.rangePercent) {
-  const base = area * ratePerSqft * rates.floorFactor[floors];
+export function estimateRange(area: number) {
   return {
-    base: Math.round(base),
-    low: Math.round(base * (1 - rangePercent / 100)),
-    high: Math.round(base * (1 + rangePercent / 100)),
+    low: Math.round(area * PACKAGE_RATE_MIN),
+    high: Math.round(area * PACKAGE_RATE_MAX),
   };
-}
-
-export function suggestedBuiltUp(plotSqYards: number, floors: Floors, coveragePercent = rates.plotHelper.coveragePercent) {
-  return Math.round(plotSqYards * 9 * (coveragePercent / 100) * floorsCount(floors));
 }
 
 const words = { en: { lakh: "lakh", crore: "crore" }, te: { lakh: "లక్షలు", crore: "కోట్లు" } };

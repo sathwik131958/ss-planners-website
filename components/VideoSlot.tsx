@@ -4,7 +4,7 @@ import { PlayIcon } from "./Icons";
 export function VideoSlot({ video, title, soonLabel }: { video: string | null; title: string; soonLabel: string }) {
   if (!video) {
     return (
-      <div className="flex aspect-video flex-col items-center justify-center gap-2 rounded-lg bg-line/60 text-muted">
+      <div className="flex aspect-video flex-col items-center justify-center gap-2 rounded-lg bg-surface-soft text-content-muted">
         <PlayIcon width={40} height={40} />
         <p className="font-medium">{soonLabel}</p>
       </div>

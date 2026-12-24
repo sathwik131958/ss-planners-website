@@ -20,13 +20,13 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
       <div className="wrap grid gap-5 lg:grid-cols-2">
         {services.map((service) => (
           <section key={service.id} id={service.id} className="card flex flex-col gap-3">
-            <h2 className="text-xl font-bold text-navy">{t(service.title, lang)}</h2>
-            <p>{t(service.summary, lang)}</p>
-            <h3 className="font-bold text-navy">{labels.how}</h3>
-            <ol className="list-decimal space-y-1 pl-6 marker:font-bold marker:text-orange-dark">
+            <h2 className="text-xl font-bold text-content">{t(service.title, lang)}</h2>
+            <p className="text-content-muted">{t(service.summary, lang)}</p>
+            <h3 className="font-bold text-content">{labels.how}</h3>
+            <ol className="list-decimal space-y-1 pl-6 marker:font-bold marker:text-link">
               {service.steps.map((step) => <li key={step.en}>{t(step, lang)}</li>)}
             </ol>
-            <Link href={`${href(lang, "/contact")}?service=${service.id}`} className="btn btn-secondary mt-auto">{t(service.cta, lang)}</Link>
+            <Link href={`${href(lang, "/contact")}?service=${service.id}`} className="btn btn-primary mt-auto">{t(service.cta, lang)}</Link>
           </section>
         ))}
       </div>

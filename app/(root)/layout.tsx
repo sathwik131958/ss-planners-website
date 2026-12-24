@@ -1,8 +1,10 @@
 import "../globals.css";
+import { ThemeInit } from "@/components/ThemeInit";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head><ThemeInit /></head>
       <body>{children}</body>
     </html>
   );

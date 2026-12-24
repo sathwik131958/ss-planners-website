@@ -10,7 +10,7 @@
   --color-teal: #2fb5a8;
   --color-teal-dark: #146b63;
   --color-teal-tint: #e5f6f4;
-  --color-paper: #f7fafc;
+  --color-paper: #f5f1e9;
   --color-ink: #16243b;
   --color-muted: #4b5a73;
   --color-line: #d9e2ee;
@@ -18,18 +18,126 @@
 
 @theme inline {
   --font-sans: var(--font-latin), var(--font-telugu), system-ui, sans-serif;
+  --color-canvas: var(--surface-canvas);
+  --color-surface: var(--surface-raised);
+  --color-surface-soft: var(--surface-soft);
+  --color-content: var(--text-primary);
+  --color-content-muted: var(--text-secondary);
+  --color-stroke: var(--border-subtle);
+  --color-accent: var(--action-primary);
+  --color-accent-hover: var(--action-primary-hover);
+  --color-link: var(--text-link);
+}
+
+:root {
+  color-scheme: light;
+  --surface-canvas: #f5f1e9;
+  --surface-raised: #fffdf8;
+  --surface-soft: #ece5d9;
+  --text-primary: #172b3a;
+  --text-secondary: #4b5c65;
+  --border-subtle: #d4c9ba;
+  --action-primary: #b84a0c;
+  --action-primary-hover: #963b0a;
+  --action-foreground: #ffffff;
+  --text-link: #a8430c;
+  --focus-ring: #b84a0c;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-canvas: #101b25;
+  --surface-raised: #1b2a36;
+  --surface-soft: #273b47;
+  --text-primary: #f3f7fd;
+  --text-secondary: #bdcbe0;
+  --border-subtle: #49606b;
+  --action-primary: #f26a21;
+  --action-primary-hover: #d95b17;
+  --action-foreground: #10264a;
+  --text-link: #ffab72;
+  --focus-ring: #ffab72;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --surface-canvas: #101b25;
+    --surface-raised: #1b2a36;
+    --surface-soft: #273b47;
+    --text-primary: #f3f7fd;
+    --text-secondary: #bdcbe0;
+    --border-subtle: #49606b;
+    --action-primary: #f26a21;
+    --action-primary-hover: #d95b17;
+    --action-foreground: #10264a;
+    --text-link: #ffab72;
+    --focus-ring: #ffab72;
+  }
 }
 
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
+  scroll-behavior: auto;
+  scroll-padding-top: 10rem;
+  scroll-padding-bottom: calc(6rem + env(safe-area-inset-bottom));
 }
 
 body {
-  background: var(--color-paper);
-  color: var(--color-ink);
+  background: var(--surface-canvas);
+  color: var(--text-primary);
   font-size: 1.0625rem;
   line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+/* Gentle architectural depth without putting decoration behind body text. */
+body > header {
+  box-shadow: 0 2px 18px color-mix(in srgb, var(--text-primary) 7%, transparent);
+}
+
+/* Let nested cards and form controls shrink inside flex and grid layouts. */
+@layer base {
+  :where(.grid, .flex) > * {
+    min-width: 0;
+  }
+}
+
+:where(img, video) {
+  max-width: 100%;
+}
+
+:where(button, a, summary, label) > svg {
+  flex-shrink: 0;
+}
+
+/* Keep focused controls clear of the floating desktop action as they scroll. */
+:where(input, select, textarea, button, summary, a, [tabindex]) {
+  scroll-margin-block: 1rem;
+}
+
+@media (max-width: 767px) {
+  main#main {
+    padding-bottom: calc(6rem + env(safe-area-inset-bottom));
+  }
+  body > footer {
+    padding-bottom: calc(7rem + env(safe-area-inset-bottom));
+  }
+}
+
+@media (min-width: 768px) {
+  body > footer {
+    padding-bottom: 6rem;
+  }
+}
+
+/* A sticky header should not consume most of a landscape phone screen. */
+@media (max-height: 500px) {
+  body > header {
+    position: relative;
+  }
+  html {
+    scroll-padding-top: 1rem;
+  }
 }
 
 /* Telugu vowel signs need more vertical room and no tight tracking. */
@@ -42,11 +150,15 @@ html[lang="te"] :is(h1, h2, h3) {
 }
 
 :focus-visible {
-  outline: 3px solid var(--color-orange-dark);
+  outline: 3px solid var(--focus-ring);
   outline-offset: 2px;
 }
 .on-dark :focus-visible {
   outline-color: #fff;
+}
+body > a[href="#main"]:focus-visible {
+  background: var(--surface-raised);
+  color: var(--text-primary);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -55,36 +167,55 @@ html[lang="te"] :is(h1, h2, h3) {
   }
 }
 
+@keyframes project-cover-reveal {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.project-cover-reveal { animation: project-cover-reveal 450ms ease-out both; }
+.project-cover-reveal img { transition: transform 350ms ease; }
+.group:hover .project-cover-reveal img { transform: scale(1.035); }
+@media (prefers-reduced-motion: reduce) {
+  .project-cover-reveal { animation: none; }
+  .project-cover-reveal img { transition: none; }
+  .group:hover .project-cover-reveal img { transform: none; }
+}
+
 @layer components {
   .wrap {
     @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
   }
   .btn {
     @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg px-5 py-2 text-center font-semibold transition-colors;
+    max-width: 100%;
+    white-space: normal;
   }
   .btn-primary {
-    @apply bg-orange-dark text-white hover:bg-navy;
+    @apply bg-accent hover:bg-accent-hover;
+    color: var(--action-foreground);
   }
   .btn-secondary {
-    @apply border-2 border-navy bg-white text-navy hover:bg-navy hover:text-white;
+    @apply border-2 border-stroke bg-surface text-content hover:bg-surface-soft;
   }
   .btn-whatsapp {
     @apply bg-teal text-navy-dark hover:bg-teal-tint;
   }
   .card {
-    @apply rounded-xl border border-line bg-white p-5;
+    @apply rounded-xl border border-stroke bg-surface p-5;
+    box-shadow: 0 3px 20px color-mix(in srgb, var(--text-primary) 5%, transparent);
   }
   .field {
-    @apply mt-1 block min-h-12 w-full rounded-lg border border-muted/60 bg-white px-3 text-base text-ink;
+    @apply mt-1 block min-h-12 w-full rounded-lg border border-stroke bg-surface px-3 text-base text-content;
+    min-width: 0;
+    border-color: color-mix(in srgb, var(--text-secondary) 80%, var(--surface-raised));
   }
   .choice {
-    @apply flex min-h-12 cursor-pointer items-center justify-center rounded-lg border border-muted/60 bg-white px-3 py-2 text-center font-semibold text-navy;
+    @apply flex min-h-12 cursor-pointer items-center justify-center rounded-lg border border-stroke bg-surface px-3 py-2 text-center font-semibold text-content;
   }
   .choice:has(:checked) {
     @apply border-navy bg-navy text-white;
   }
   .choice:has(:focus-visible) {
-    outline: 3px solid var(--color-orange-dark);
+    outline: 3px solid var(--focus-ring);
     outline-offset: 2px;
   }
   .chip {

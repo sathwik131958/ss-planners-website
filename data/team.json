@@ -6,123 +6,18 @@
       "te": "దుంపేటి నాగరాజు"
     },
     "role": {
-      "en": "Proprietor, licensed surveyor and building planner",
-      "te": "యజమాని, లైసెన్స్ పొందిన సర్వేయర్, బిల్డింగ్ ప్లానర్"
+      "en": "Proprietor",
+      "te": "యజమాని"
     },
     "employment": "inhouse",
     "experience": {
-      "en": "Experience details coming soon",
-      "te": "అనుభవం వివరాలు త్వరలో"
+      "en": "",
+      "te": ""
     },
     "about": {
-      "en": "Surveys the plot, prepares the plan and is responsible for the whole job.",
-      "te": "స్థలం సర్వే చేసి, ప్లాన్ తయారు చేసి, మొత్తం పనికి బాధ్యత వహిస్తారు."
+      "en": "",
+      "te": ""
     },
-    "image": "nagaraju.jpg"
-  },
-  {
-    "id": "supervisor",
-    "name": {
-      "en": "Name to be added",
-      "te": "పేరు త్వరలో"
-    },
-    "role": {
-      "en": "Site supervisor",
-      "te": "సైట్ సూపర్‌వైజర్"
-    },
-    "employment": "inhouse",
-    "experience": {
-      "en": "Experience details coming soon",
-      "te": "అనుభవం వివరాలు త్వరలో"
-    },
-    "about": {
-      "en": "On site daily. Checks materials and work, and sends the daily update.",
-      "te": "ప్రతిరోజూ సైట్‌లో ఉంటారు. సామగ్రి, పని తనిఖీ చేసి రోజువారీ అప్‌డేట్ పంపుతారు."
-    },
-    "image": "supervisor.jpg"
-  },
-  {
-    "id": "masons",
-    "name": {
-      "en": "Mason team",
-      "te": "మేస్త్రీల బృందం"
-    },
-    "role": {
-      "en": "Masonry, concrete and plastering",
-      "te": "ఇటుక పని, కాంక్రీట్, ప్లాస్టరింగ్"
-    },
-    "employment": "inhouse",
-    "experience": {
-      "en": "Experience details coming soon",
-      "te": "అనుభవం వివరాలు త్వరలో"
-    },
-    "about": {
-      "en": "Regular crew for structure and masonry work.",
-      "te": "స్ట్రక్చర్, మేస్త్రీ పనులకు రోజూ పనిచేసే బృందం."
-    },
-    "image": "masons.jpg"
-  },
-  {
-    "id": "electrician",
-    "name": {
-      "en": "Electrical contractor",
-      "te": "ఎలక్ట్రికల్ కాంట్రాక్టర్"
-    },
-    "role": {
-      "en": "Wiring and earthing",
-      "te": "వైరింగ్, ఎర్తింగ్"
-    },
-    "employment": "subcontract",
-    "experience": {
-      "en": "Experience details coming soon",
-      "te": "అనుభవం వివరాలు త్వరలో"
-    },
-    "about": {
-      "en": "Subcontracted specialist, checked by our supervisor.",
-      "te": "బయటి నిపుణులు. మా సూపర్‌వైజర్ పని తనిఖీ చేస్తారు."
-    },
-    "image": "electrician.jpg"
-  },
-  {
-    "id": "plumber",
-    "name": {
-      "en": "Plumbing contractor",
-      "te": "ప్లంబింగ్ కాంట్రాక్టర్"
-    },
-    "role": {
-      "en": "Water and drainage lines",
-      "te": "నీటి, డ్రైనేజీ పైపులు"
-    },
-    "employment": "subcontract",
-    "experience": {
-      "en": "Experience details coming soon",
-      "te": "అనుభవం వివరాలు త్వరలో"
-    },
-    "about": {
-      "en": "Subcontracted specialist, pressure-tested before plastering.",
-      "te": "బయటి నిపుణులు. ప్లాస్టరింగ్‌కు ముందు ప్రెజర్ టెస్ట్ చేస్తాం."
-    },
-    "image": "plumber.jpg"
-  },
-  {
-    "id": "carpenter-painter",
-    "name": {
-      "en": "Carpentry and painting teams",
-      "te": "వడ్రంగి, పెయింటింగ్ బృందాలు"
-    },
-    "role": {
-      "en": "Doors, windows and paint",
-      "te": "తలుపులు, కిటికీలు, పెయింట్"
-    },
-    "employment": "subcontract",
-    "experience": {
-      "en": "Experience details coming soon",
-      "te": "అనుభవం వివరాలు త్వరలో"
-    },
-    "about": {
-      "en": "Subcontracted teams for finishing work.",
-      "te": "ఫినిషింగ్ పనులకు బయటి బృందాలు."
-    },
-    "image": "carpenter-painter.jpg"
+    "image": ""
   }
 ]

@@ -13,7 +13,7 @@ export function Footer({ lang }: { lang: Lang }) {
           <p className="text-lg font-bold">{site.businessName}</p>
           <p className="mt-2 text-white/85">{t(site.tagline, lang)}</p>
           <p className="mt-3 text-white/85">{c.proprietor}: {site.owner}</p>
-          <p className="text-white/85">{site.licenseNumber ? `${c.licence}: ${site.licenseNumber}` : c.licenceSoon}</p>
+          {site.licenseNumber && <p className="text-white/85">{c.licence}: {site.licenseNumber}</p>}
         </div>
         <div>
           <h2 className="font-bold">{c.address}</h2>
@@ -28,8 +28,7 @@ export function Footer({ lang }: { lang: Lang }) {
           </ul>
           <h2 className="mt-4 font-bold">{c.areas}</h2>
           <p className="text-white/85">{site.areas.map((area) => t(area, lang)).join(", ")}</p>
-          <h2 className="mt-4 font-bold">{c.hours}</h2>
-          <p className="text-white/85">{t(site.hours, lang)}</p>
+          {site.hours.en && <><h2 className="mt-4 font-bold">{c.hours}</h2><p className="text-white/85">{t(site.hours, lang)}</p></>}
         </div>
         <nav aria-label={c.quickLinks}>
           <h2 className="font-bold">{c.quickLinks}</h2>

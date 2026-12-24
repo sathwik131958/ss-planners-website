@@ -4,7 +4,9 @@ import { PageShell } from "@/components/PageShell";
 import { ProjectCard } from "@/components/ProjectCard";
 import { getLocalized, href, t } from "@/lib/i18n";
 import { getLang } from "@/lib/params";
-import { packageName, projects, sizeBucket } from "@/lib/projects";
+import { packageName, sizeBucket } from "@/lib/projects";
+import { publishedProjects } from "@/lib/managed-projects";
+export const dynamic = "force-dynamic";
 import { pageMetadata } from "@/lib/seo";
 import { ui } from "@/lib/site";
 
@@ -14,6 +16,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/projects">
 
 export default async function ProjectsPage({ params }: PageProps<"/[lang]/projects">) {
   const lang = await getLang(params);
+  const projects = await publishedProjects();
   const labels = getLocalized(ui.projects, lang);
   const unique = (values: string[]) => [...new Set(values)];
 
@@ -32,7 +35,9 @@ export default async function ProjectsPage({ params }: PageProps<"/[lang]/projec
   return (
     <PageShell page="projects" lang={lang}>
       <div className="wrap">
-        <FilterGrid
+        {projects.length === 0 ? (
+          <p className="card">{lang === "te" ? "ప్రాజెక్టులు ప్రచురించిన తర్వాత ఇక్కడ కనిపిస్తాయి." : "Published projects will appear here."}</p>
+        ) : <FilterGrid
           filters={filters}
           labels={{ all: labels.all, none: labels.none, count: labels.count }}
           items={projects.map((p) => ({
@@ -40,9 +45,9 @@ export default async function ProjectsPage({ params }: PageProps<"/[lang]/projec
             values: { area: p.areaId, size: sizeBucket(p.builtUpArea), package: p.package },
             card: <ProjectCard project={p} lang={lang} />,
           }))}
-        />
+        />}
       </div>
-      <CtaBand title={labels.ctaTitle} label={labels.visit} to={href(lang, "/contact")} />
+      <CtaBand title={projects.length ? labels.ctaTitle : (lang === "te" ? "మీ ప్రాజెక్ట్ గురించి మాట్లాడుకుందాం" : "Discuss your project")} label={projects.length ? labels.visit : (lang === "te" ? "విచారించండి" : "Enquire")} to={href(lang, "/contact")} />
     </PageShell>
   );
 }

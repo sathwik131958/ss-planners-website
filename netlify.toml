@@ -1,9 +1,5 @@
 [build]
   command = "npm run build"
-  publish = "out"
 
-[[redirects]]
-  from = "/"
-  to = "/en/"
-  status = 302
-  force = true
+# Netlify's Next.js integration deploys the server routes and functions.
+# Do not publish the former static-export directory: Admin needs a server.

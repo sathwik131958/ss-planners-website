@@ -16,18 +16,18 @@ export function FilterGrid({ filters, items, labels }: {
 
   return (
     <>
-      <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+      <div className="card grid gap-4 bg-surface-soft sm:grid-cols-2 lg:grid-cols-4">
         {filters.map((filter) => (
-          <label key={filter.key} className="font-semibold text-navy">
+          <label key={filter.key} className="block font-semibold text-content">
             {filter.label}
-            <select className="field" value={selected[filter.key] ?? ""} onChange={(e) => setSelected((s) => ({ ...s, [filter.key]: e.target.value }))}>
+            <select className="field min-h-14" value={selected[filter.key] ?? ""} onChange={(e) => setSelected((s) => ({ ...s, [filter.key]: e.target.value }))}>
               <option value="">{labels.all}</option>
               {filter.options.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
             </select>
           </label>
         ))}
       </div>
-      <p role="status" className="my-3 text-sm text-muted">{fill(labels.count, { n: shown.length })}</p>
+      <p role="status" className="my-4 text-sm font-semibold text-content-muted">{fill(labels.count, { n: shown.length })}</p>
       {shown.length === 0 && <p className="card">{labels.none}</p>}
       <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {shown.map((item) => <li key={item.id} className="flex">{item.card}</li>)}

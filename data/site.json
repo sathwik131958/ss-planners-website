@@ -1,15 +1,16 @@
 {
-  "_note": "Phone numbers are from the business card; confirm with client, including which one is on WhatsApp. Set demoMode to false only after all sample content is replaced.",
-  "demoMode": true,
   "hideFromSearch": false,
-  "siteUrl": "https://example.com",
   "businessName": "SS Planners & Constructions",
   "tagline": {
     "en": "Clear price. Honest timelines. Your house, built end to end.",
     "te": "స్పష్టమైన ధర. నిజాయితీ గల గడువు. మీ ఇల్లు, మొదటి నుండి చివరి వరకు."
   },
   "owner": "Dumpeti Nagaraju",
-  "phones": ["9948800378", "9347393582", "9392006729"],
+  "phones": [
+    "9948800378",
+    "9347393582",
+    "9392006729"
+  ],
   "whatsapp": "919948800378",
   "whatsappPrefill": {
     "en": "Hi, I'm interested in building a house.",
@@ -20,13 +21,22 @@
     "te": "చర్చి ఎదురుగా, వెల్లంపల్లి రోడ్, పరకాల"
   },
   "areas": [
-    { "en": "Parkal", "te": "పరకాల" },
-    { "en": "Hanumakonda", "te": "హనుమకొండ" },
-    { "en": "Warangal", "te": "వరంగల్" }
+    {
+      "en": "Parkal",
+      "te": "పరకాల"
+    },
+    {
+      "en": "Hanumakonda",
+      "te": "హనుమకొండ"
+    },
+    {
+      "en": "Warangal",
+      "te": "వరంగల్"
+    }
   ],
   "hours": {
-    "en": "Monday to Saturday, 9 am to 7 pm (sample hours)",
-    "te": "సోమవారం నుండి శనివారం, ఉదయం 9 నుండి సాయంత్రం 7 వరకు (నమూనా సమయాలు)"
+    "en": "",
+    "te": ""
   },
   "licenseNumber": null
 }

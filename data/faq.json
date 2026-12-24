@@ -15,8 +15,8 @@
       "te": "దాచిన ఖర్చులు ఉంటాయా?"
     },
     "answer": {
-      "en": "Each package lists what is included and what costs extra. Anything you add later is priced and agreed in writing before the work is done.",
-      "te": "ప్రతి ప్యాకేజీలో ఏమి ఉంటుంది, దేనికి అదనం అని రాసి ఉంటుంది. తర్వాత మీరు ఏదైనా జోడిస్తే, పని చేసే ముందు ధర రాతపూర్వకంగా నిర్ణయిస్తాం."
+      "en": "The construction package lists what is included and what costs extra. Anything you add later is priced and agreed in writing before the work is done.",
+      "te": "నిర్మాణ ప్యాకేజీలో ఏమి ఉంటుంది, దేనికి అదనం అని రాసి ఉంటుంది. తర్వాత మీరు ఏదైనా జోడిస్తే, పని చేసే ముందు ధర రాతపూర్వకంగా నిర్ణయిస్తాం."
     }
   },
   {
@@ -75,8 +75,8 @@
       "te": "ఏ సామగ్రి వాడతారు?"
     },
     "answer": {
-      "en": "The brands and grades for each package are listed on the Packages page. A substitute is used only after you agree.",
-      "te": "ప్రతి ప్యాకేజీలో వాడే బ్రాండ్లు, గ్రేడ్లు ప్యాకేజీల పేజీలో ఉన్నాయి. మీ అంగీకారం లేకుండా వేరేది వాడం."
+      "en": "The construction package lists materials and specifications on its page. A substitute is used only after you agree.",
+      "te": "నిర్మాణ ప్యాకేజీ పేజీలో సామగ్రి, వివరాలు ఉన్నాయి. మీ అంగీకారం లేకుండా వేరేది వాడం."
     }
   },
   {
@@ -87,16 +87,6 @@
     "answer": {
       "en": "Discuss this before signing. We will say what is possible and how the price changes.",
       "te": "ఒప్పందానికి ముందే మాట్లాడండి. ఏది సాధ్యం, ధర ఎలా మారుతుంది అని చెబుతాం."
-    }
-  },
-  {
-    "question": {
-      "en": "Is there a warranty?",
-      "te": "వారంటీ ఉందా?"
-    },
-    "answer": {
-      "en": "Yes. Warranty terms are written into the agreement. Sample terms are on the Process page.",
-      "te": "ఉంది. వారంటీ షరతులు ఒప్పందంలో రాస్తాం. నమూనా షరతులు పని విధానం పేజీలో ఉన్నాయి."
     }
   },
   {

@@ -1,4 +1,3 @@
-import { ChatMock } from "@/components/ChatMock";
 import { CtaBand } from "@/components/CtaBand";
 import { CheckIcon } from "@/components/Icons";
 import { PageShell } from "@/components/PageShell";
@@ -23,13 +22,9 @@ export default async function DailyUpdatePage({ params }: PageProps<"/[lang]/dai
           <SectionHeading title={labels.promiseTitle} intro={labels.promise} />
           <ul className="card space-y-2">
             {[labels.point1, labels.point2, labels.point3, labels.point4].map((point) => (
-              <li key={point} className="flex gap-2"><CheckIcon className="mt-1 shrink-0 text-teal-dark" />{point}</li>
+              <li key={point} className="flex gap-2"><CheckIcon className="mt-1 shrink-0 text-content" />{point}</li>
             ))}
           </ul>
-        </section>
-        <section>
-          <SectionHeading title={labels.sampleTitle} />
-          <ChatMock lang={lang} />
         </section>
       </div>
       <CtaBand title={labels.ctaTitle} label={t(ui.common.enquire, lang)} to={href(lang, "/contact")} />

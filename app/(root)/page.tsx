@@ -14,7 +14,7 @@ export default function RootRedirect() {
   return (
     <main className="wrap py-10">
       <meta httpEquiv="refresh" content="0; url=/en/" />
-      <h1 className="text-2xl font-bold text-navy">{site.businessName}</h1>
+      <h1 className="text-2xl font-bold text-content">{site.businessName}</h1>
       <Link href="/en" className="btn btn-primary mt-4">English</Link>{" "}
       <Link href="/te" lang="te" className="btn btn-secondary mt-4">తెలుగు</Link>
     </main>

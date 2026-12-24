@@ -6,9 +6,9 @@ import { ChatIcon } from "./Icons";
 export function Field({ id, label, error, children }: { id: string; label: string; error?: string; children: React.ReactNode }) {
   return (
     <div>
-      <label htmlFor={id} className="font-semibold text-navy">{label}</label>
+      <label htmlFor={id} className="font-semibold text-content">{label}</label>
       {children}
-      {error && <p id={`${id}-error`} className="mt-1 text-sm font-semibold text-orange-dark">{error}</p>}
+      {error && <p id={`${id}-error`} className="mt-1 text-sm font-semibold text-link">{error}</p>}
     </div>
   );
 }
@@ -32,8 +32,8 @@ export function SuccessPanel({ title, message, whatsappHref, whatsappLabel, edit
   useEffect(() => heading.current?.focus(), []);
 
   return (
-    <div role="status" className="rounded-xl border-2 border-teal bg-teal-tint p-5">
-      <h3 ref={heading} tabIndex={-1} className="text-xl font-bold text-navy">{title}</h3>
+    <div role="status" className="rounded-xl border-2 border-stroke bg-surface-soft p-5 text-content">
+      <h3 ref={heading} tabIndex={-1} className="text-xl font-bold text-content">{title}</h3>
       <p className="mt-2">{message}</p>
       <div className="mt-4 flex flex-wrap gap-3">
         <a href={whatsappHref} target="_blank" rel="noopener" className="btn btn-whatsapp border border-teal-dark"><ChatIcon />{whatsappLabel}</a>

@@ -1,6 +1,5 @@
 import { CtaBand } from "@/components/CtaBand";
 import { PageShell } from "@/components/PageShell";
-import { PlanFilter } from "@/components/PlanFilter";
 import { t } from "@/lib/i18n";
 import { getLang } from "@/lib/params";
 import { pageMetadata } from "@/lib/seo";
@@ -16,7 +15,7 @@ export default async function PlansPage({ params }: PageProps<"/[lang]/plans">) 
 
   return (
     <PageShell page="plans" lang={lang}>
-      <div className="wrap"><PlanFilter lang={lang} /></div>
+      <div className="wrap"><p className="card">{lang === "te" ? "ప్రస్తుతం ప్రణాళికలు అందుబాటులో లేవు." : "No plans are available yet."}</p></div>
       <CtaBand title={t(ui.plans.ctaTitle, lang)} label={t(ui.common.whatsapp, lang)} to={whatsappLink(t(site.whatsappPrefill, lang))} external />
     </PageShell>
   );

@@ -149,57 +149,6 @@
       ]
     }
   ],
-  "paymentStages": [
-    {
-      "label": {
-        "en": "Agreement and drawings",
-        "te": "ఒప్పందం, డ్రాయింగ్స్"
-      },
-      "percent": 10
-    },
-    {
-      "label": {
-        "en": "Foundation complete",
-        "te": "పునాది పూర్తి"
-      },
-      "percent": 15
-    },
-    {
-      "label": {
-        "en": "Plinth and columns",
-        "te": "ప్లింత్, పిల్లర్లు"
-      },
-      "percent": 15
-    },
-    {
-      "label": {
-        "en": "Slab complete",
-        "te": "స్లాబ్ పూర్తి"
-      },
-      "percent": 25
-    },
-    {
-      "label": {
-        "en": "Brickwork and plastering",
-        "te": "ఇటుక పని, ప్లాస్టరింగ్"
-      },
-      "percent": 20
-    },
-    {
-      "label": {
-        "en": "Flooring and fittings",
-        "te": "ఫ్లోరింగ్, ఫిట్టింగ్స్"
-      },
-      "percent": 10
-    },
-    {
-      "label": {
-        "en": "Handover",
-        "te": "అప్పగింత"
-      },
-      "percent": 5
-    }
-  ],
   "approvals": [
     {
       "en": "Building permission from the municipality or gram panchayat",
@@ -213,25 +162,5 @@
       "en": "Electricity and water connection applications",
       "te": "కరెంట్, నీటి కనెక్షన్ దరఖాస్తులు"
     }
-  ],
-  "warranty": {
-    "intro": {
-      "en": "Sample warranty terms. The final terms are written into your agreement.",
-      "te": "ఇవి నమూనా వారంటీ షరతులు. తుది షరతులు మీ ఒప్పందంలో రాస్తాం."
-    },
-    "terms": [
-      {
-        "en": "Structure: 5 years",
-        "te": "ఇంటి స్ట్రక్చర్: 5 సంవత్సరాలు"
-      },
-      {
-        "en": "Waterproofing of bathrooms and terrace: 2 years",
-        "te": "బాత్రూమ్, డాబా వాటర్‌ప్రూఫింగ్: 2 సంవత్సరాలు"
-      },
-      {
-        "en": "Plumbing and electrical workmanship: 1 year",
-        "te": "ప్లంబింగ్, ఎలక్ట్రికల్ పనితనం: 1 సంవత్సరం"
-      }
-    ]
-  }
+  ]
 }

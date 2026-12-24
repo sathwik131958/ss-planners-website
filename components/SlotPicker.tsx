@@ -33,7 +33,7 @@ export function SlotPicker({ lang, labels, value, onChange }: {
   return (
     <div className="space-y-4">
       <fieldset>
-        <legend className="font-semibold text-navy">{labels.day}</legend>
+        <legend className="font-semibold text-content">{labels.day}</legend>
         <div className="mt-1 grid min-h-24 grid-cols-3 gap-2 sm:grid-cols-4 lg:grid-cols-7">
           {today && nextDays(today).map((day) => (
             <label key={day} className="choice text-sm">
@@ -44,7 +44,7 @@ export function SlotPicker({ lang, labels, value, onChange }: {
         </div>
       </fieldset>
       <fieldset>
-        <legend className="font-semibold text-navy">{labels.time}</legend>
+        <legend className="font-semibold text-content">{labels.time}</legend>
         <div className="mt-1 grid grid-cols-3 gap-2">
           {times.map((time) => (
             <label key={time} className="choice text-sm">
@@ -57,7 +57,7 @@ export function SlotPicker({ lang, labels, value, onChange }: {
       <div className="flex flex-wrap items-center justify-between gap-2">
         <p className="text-sm text-muted">{labels.note}</p>
         {(value.day || value.time) && (
-          <button type="button" className="min-h-11 font-semibold text-navy underline" onClick={() => onChange({ day: "", time: "" })}>{labels.clear}</button>
+          <button type="button" className="min-h-11 font-semibold text-link underline" onClick={() => onChange({ day: "", time: "" })}>{labels.clear}</button>
         )}
       </div>
     </div>

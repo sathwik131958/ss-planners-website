@@ -13,16 +13,16 @@ export function SafeImage({ src, alt, lang, className = "aspect-[4/3]", sizes = 
   src: string; alt: string; lang: Lang; className?: string; sizes?: string; eager?: boolean;
 }) {
   const placeholder = (
-    <span role="img" aria-label={alt} className="absolute inset-0 flex flex-col items-center justify-center gap-1 bg-line/60 text-muted">
+    <span role="img" aria-label={alt} className="absolute inset-0 flex flex-col items-center justify-center gap-1 bg-surface-soft text-content-muted">
       <ImageIcon width={32} height={32} />
-      <span className="text-sm font-medium">{t(ui.common.sampleImage, lang)}</span>
+      <span className="text-sm font-medium">{t(ui.common.imageUnavailable, lang)}</span>
     </span>
   );
-  const exists = existsSync(path.join(process.cwd(), "public", src));
+  const exists = src.startsWith("/api/project-images/") || existsSync(path.join(process.cwd(), "public", src));
 
   return (
     <div className={`relative overflow-hidden rounded-lg ${className}`}>
-      {exists ? <ImageWithFallback src={src} alt={alt} sizes={sizes} eager={eager} fallback={placeholder} /> : placeholder}
+      {exists ? <ImageWithFallback key={src} src={src} alt={alt} sizes={sizes} eager={eager} fallback={placeholder} /> : placeholder}
     </div>
   );
 }

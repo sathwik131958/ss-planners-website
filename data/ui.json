@@ -5,8 +5,8 @@
       "te": "హోమ్"
     },
     "packages": {
-      "en": "Packages",
-      "te": "ప్యాకేజీలు"
+      "en": "Construction Package & Product Quality",
+      "te": "Construction Package & Product Quality"
     },
     "estimator": {
       "en": "Estimator",
@@ -86,18 +86,6 @@
       "en": "Main menu",
       "te": "ప్రధాన మెనూ"
     },
-    "demoBanner": {
-      "en": "Sample data for demo",
-      "te": "ఇది డెమో కోసం నమూనా సమాచారం"
-    },
-    "sample": {
-      "en": "Sample",
-      "te": "నమూనా"
-    },
-    "sampleImage": {
-      "en": "Sample image",
-      "te": "నమూనా చిత్రం"
-    },
     "address": {
       "en": "Office",
       "te": "కార్యాలయం"
@@ -126,10 +114,6 @@
       "en": "Licence number",
       "te": "లైసెన్స్ నంబర్"
     },
-    "licenceSoon": {
-      "en": "Licence details coming soon",
-      "te": "లైసెన్స్ వివరాలు త్వరలో"
-    },
     "notFound": {
       "en": "Page not found",
       "te": "పేజీ కనబడలేదు"
@@ -137,110 +121,10 @@
     "goHome": {
       "en": "Go to home page",
       "te": "హోమ్ పేజీకి వెళ్లండి"
-    }
-  },
-  "packages": {
-    "perSqft": {
-      "en": "per sq ft",
-      "te": "చదరపు అడుగుకు"
     },
-    "popular": {
-      "en": "Recommended",
-      "te": "మా సిఫార్సు"
-    },
-    "included": {
-      "en": "What is included",
-      "te": "ధరలో ఉండేవి"
-    },
-    "extra": {
-      "en": "What's extra (not in the rate)",
-      "te": "అదనపు ఖర్చులు (ధరలో లేవు)"
-    },
-    "materials": {
-      "en": "Materials",
-      "te": "సామగ్రి"
-    },
-    "item": {
-      "en": "Item",
-      "te": "వస్తువు"
-    },
-    "brandGrade": {
-      "en": "Brand and grade",
-      "te": "బ్రాండ్, గ్రేడ్"
-    },
-    "sampleBrands": {
-      "en": "Brands shown are samples and will be confirmed.",
-      "te": "ఇక్కడ చూపిన బ్రాండ్లు నమూనా మాత్రమే. తర్వాత ఖరారు చేస్తాం."
-    },
-    "estimate": {
-      "en": "Estimate my budget",
-      "te": "నా బడ్జెట్ అంచనా వేయండి"
-    },
-    "estimateWith": {
-      "en": "Estimate with {name}",
-      "te": "{name}తో అంచనా"
-    },
-    "ctaTitle": {
-      "en": "What would your house cost?",
-      "te": "మీ ఇంటికి ఎంత ఖర్చవుతుంది?"
-    }
-  },
-  "estimator": {
-    "area": {
-      "en": "Built-up area (sq ft, all floors together)",
-      "te": "నిర్మాణ విస్తీర్ణం (చ.అ., అన్ని అంతస్తులు కలిపి)"
-    },
-    "areaError": {
-      "en": "Enter an area between {min} and {max} sq ft.",
-      "te": "{min} నుండి {max} చ.అ. మధ్య విస్తీర్ణం ఇవ్వండి."
-    },
-    "floors": {
-      "en": "Floors",
-      "te": "అంతస్తులు"
-    },
-    "package": {
-      "en": "Package",
-      "te": "ప్యాకేజీ"
-    },
-    "helper": {
-      "en": "Not sure of the area? Use your plot size",
-      "te": "విస్తీర్ణం తెలియదా? స్థలం పరిమాణంతో లెక్కించండి"
-    },
-    "plot": {
-      "en": "Plot size (sq yards)",
-      "te": "స్థలం పరిమాణం (చ. గజాలు)"
-    },
-    "suggestion": {
-      "en": "Suggested built-up area: {area} sq ft (about {coverage}% of the plot on each floor).",
-      "te": "సూచించే నిర్మాణ విస్తీర్ణం: {area} చ.అ. (ప్రతి అంతస్తులో స్థలంలో సుమారు {coverage}%)."
-    },
-    "useArea": {
-      "en": "Use this area",
-      "te": "ఈ విస్తీర్ణం వాడండి"
-    },
-    "result": {
-      "en": "Estimated cost",
-      "te": "సుమారు ఖర్చు"
-    },
-    "empty": {
-      "en": "Enter the built-up area to see the price range.",
-      "te": "ధర చూడటానికి నిర్మాణ విస్తీర్ణం ఇవ్వండి."
-    },
-    "detailTitle": {
-      "en": "Get a detailed quote",
-      "te": "వివరమైన కొటేషన్ పొందండి"
-    },
-    "detailIntro": {
-      "en": "Leave your mobile number and we will send a detailed estimate.",
-      "te": "మీ మొబైల్ నంబర్ ఇవ్వండి, వివరమైన అంచనా పంపుతాం."
-    },
-    "submit": {
-      "en": "Get detailed quote",
-      "te": "వివరమైన కొటేషన్ పొందండి"
-    },
-    "waIntro": {
-      "en": "Hi, please send me a detailed estimate.",
-      "te": "నమస్కారం, నాకు వివరమైన అంచనా పంపండి."
+    "imageUnavailable": {
+      "en": "Image unavailable",
+      "te": "చిత్రం అందుబాటులో లేదు"
     }
   },
   "form": {
@@ -311,10 +195,6 @@
     "successTitle": {
       "en": "Thank you. One more step.",
       "te": "ధన్యవాదాలు. ఇంకొక్క అడుగు."
-    },
-    "successDemo": {
-      "en": "This is a demo, so nothing has been saved. Send the details on WhatsApp to reach us.",
-      "te": "ఇది డెమో కాబట్టి ఏమీ సేవ్ కాలేదు. మమ్మల్ని చేరడానికి వివరాలను వాట్సాప్‌లో పంపండి."
     },
     "successLive": {
       "en": "Send the details on WhatsApp so we can reply quickly.",
@@ -504,13 +384,9 @@
       "en": "Walkthrough video",
       "te": "వీడియో"
     },
-    "videoSoon": {
-      "en": "Video coming soon",
-      "te": "వీడియో త్వరలో"
-    },
     "testimonial": {
-      "en": "What the owner said",
-      "te": "యజమాని మాట"
+      "en": "Customer Review",
+      "te": "కస్టమర్ సమీక్ష"
     },
     "view": {
       "en": "View project",
@@ -556,10 +432,6 @@
       "en": "Payment stages",
       "te": "చెల్లింపు దశలు"
     },
-    "paymentsNote": {
-      "en": "Sample schedule. The agreed schedule is written into your agreement.",
-      "te": "ఇది నమూనా షెడ్యూల్. నిర్ణయించిన షెడ్యూల్ ఒప్పందంలో రాస్తాం."
-    },
     "approvals": {
       "en": "Approvals",
       "te": "అనుమతులు"
@@ -602,26 +474,6 @@
       "en": "The plan for the next day",
       "te": "రేపటి పని ప్లాన్"
     },
-    "sampleTitle": {
-      "en": "Sample reports",
-      "te": "నమూనా రిపోర్టులు"
-    },
-    "work": {
-      "en": "Work done",
-      "te": "చేసిన పని"
-    },
-    "labour": {
-      "en": "Workers on site",
-      "te": "సైట్‌లో కూలీలు"
-    },
-    "next": {
-      "en": "Tomorrow",
-      "te": "రేపు"
-    },
-    "photoAlt": {
-      "en": "Site photo {n}, {date}",
-      "te": "సైట్ ఫోటో {n}, {date}"
-    },
     "ctaTitle": {
       "en": "Want updates like this for your house?",
       "te": "మీ ఇంటికీ ఇలాంటి అప్‌డేట్లు కావాలా?"
@@ -635,14 +487,6 @@
     "subcontract": {
       "en": "Subcontracted",
       "te": "సబ్‌కాంట్రాక్ట్"
-    },
-    "disclosureTitle": {
-      "en": "Our own team and subcontractors",
-      "te": "సొంత బృందం, సబ్‌కాంట్రాక్టర్లు"
-    },
-    "disclosure": {
-      "en": "Structure and masonry are done by our regular crew. Electrical, plumbing, carpentry and painting are subcontracted and checked by us. We remain responsible to you for all of it. (Sample arrangement, to be confirmed.)",
-      "te": "స్ట్రక్చర్, మేస్త్రీ పనులు మా రోజువారీ బృందం చేస్తుంది. ఎలక్ట్రికల్, ప్లంబింగ్, వడ్రంగి, పెయింటింగ్ పనులు బయటివారికి ఇచ్చి మేము తనిఖీ చేస్తాం. అన్నింటికీ మీకు బాధ్యులం మేమే. (ఇది నమూనా ఏర్పాటు, ఖరారు చేయాలి.)"
     },
     "ctaTitle": {
       "en": "Meet us before you decide",
@@ -747,12 +591,12 @@
       "te": "మమ్మల్ని ఎందుకు నమ్మవచ్చు"
     },
     "priceTitle": {
-      "en": "Fixed price",
-      "te": "స్థిర ధర"
+      "en": "Construction rate",
+      "te": "నిర్మాణ ధర"
     },
     "priceText": {
-      "en": "Packages from {rate} per sq ft, with what costs extra listed up front.",
-      "te": "చదరపు అడుగుకు {rate} నుండి ప్యాకేజీలు. అదనపు ఖర్చులు ముందే స్పష్టంగా చెబుతాం."
+      "en": "One construction package at {min}–{max} per sq ft, with extra costs listed up front.",
+      "te": "చదరపు అడుగుకు {min}–{max} ధరతో ఒక నిర్మాణ ప్యాకేజీ. అదనపు ఖర్చులు ముందే స్పష్టంగా చెబుతాం."
     },
     "priceLink": {
       "en": "See packages",
@@ -767,8 +611,8 @@
       "te": "చేసిన పని, కూలీలు, ఫోటోలు, రేపటి ప్లాన్ వాట్సాప్‌లో."
     },
     "updatesLink": {
-      "en": "See a sample update",
-      "te": "నమూనా అప్‌డేట్ చూడండి"
+      "en": "Site updates",
+      "te": "సైట్ సమాచారం"
     },
     "recordTitle": {
       "en": "On-time record",

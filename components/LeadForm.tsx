@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import type { Lang } from "@/lib/i18n";
-import { submitLead } from "@/lib/leads";
 import { useClientValue } from "@/lib/useClientValue";
 import { type ErrorKey, mobile, normalizeMobile, required, validate } from "@/lib/validate";
 import { buildMessage, whatsappLink } from "@/lib/whatsapp";
@@ -17,19 +16,18 @@ const timeKeys = ["time1", "time2", "time3", "time4"] as const;
 
 type FormLabels = Record<
   | "name" | "phone" | "location" | "plotSize" | "budget" | "ownPlot" | "yes" | "no" | "timeline" | "choose" | "optional" | "regarding"
-  | "required" | "phoneError" | "consent" | "submit" | "successTitle" | "successDemo" | "successLive" | "openWhatsapp" | "edit" | "waIntro"
+  | "required" | "phoneError" | "consent" | "submit" | "successTitle" | "successLive" | "openWhatsapp" | "edit" | "waIntro"
   | (typeof budgetKeys)[number] | (typeof timeKeys)[number],
   string
 >;
 type SlotLabels = React.ComponentProps<typeof SlotPicker>["labels"] & { visit: string };
 
-export function LeadForm({ lang, labels, slot: slotLabels, subjects, demoMode }: {
+export function LeadForm({ lang, labels, slot: slotLabels, subjects }: {
   lang: Lang;
   labels: FormLabels;
   slot: SlotLabels;
   /** Titles for links such as ?project=slug, ?service=id or ?plan=id. */
   subjects: Record<string, string>;
-  demoMode: boolean;
 }) {
   const query = new URLSearchParams(useClientValue(() => window.location.search));
   const subject = ["project", "service", "plan"].map((k) => subjects[`${k}:${query.get(k)}`]).find(Boolean);
@@ -63,7 +61,6 @@ export function LeadForm({ lang, labels, slot: slotLabels, subjects, demoMode }:
     }
     const phone = normalizeMobile(values.phone)!;
     const visit = [slot.day && formatDay(slot.day, lang), slot.time && slotLabels[slot.time as "morning"]].filter(Boolean).join(", ");
-    submitLead("contact", { ...values, phone, visitDay: slot.day, visitTime: slot.time, subject: subject ?? "" });
     setSent(
       buildMessage(labels.waIntro, [
         [labels.regarding, subject],
@@ -82,8 +79,8 @@ export function LeadForm({ lang, labels, slot: slotLabels, subjects, demoMode }:
   if (sent) {
     return (
       <SuccessPanel
-        title={labels.successTitle}
-        message={demoMode ? labels.successDemo : labels.successLive}
+        title={lang === "te" ? "సందేశం సిద్ధంగా ఉంది" : "Message ready"}
+        message={lang === "te" ? "WhatsAppలో సిద్ధమైన సందేశం తెరుచుకుంటుంది. మాకు పంపడానికి అక్కడ Send నొక్కండి." : "WhatsApp opens with a prepared message. Tap Send there to share it with us."}
         whatsappHref={whatsappLink(sent)}
         whatsappLabel={labels.openWhatsapp}
         editLabel={labels.edit}
@@ -96,6 +93,7 @@ export function LeadForm({ lang, labels, slot: slotLabels, subjects, demoMode }:
     <form onSubmit={onSubmit} noValidate className="card relative space-y-6">
       {subject && <p className="rounded-lg bg-teal-tint p-3 font-semibold text-navy">{labels.regarding}: {subject}</p>}
       <Honeypot />
+      <p className="font-semibold text-content">{lang === "te" ? "అవసరమైన వివరాలు: పేరు, మొబైల్ నంబర్, స్థలం ఉన్న ఊరు" : "Required details: name, mobile number, plot location"}</p>
       <div className="grid gap-4 sm:grid-cols-2">
         <Field id="name" label={labels.name} error={message("name")}>
           <input {...errorProps("name", message("name"))} {...bind("name")} className="field" autoComplete="name" required />
@@ -106,6 +104,10 @@ export function LeadForm({ lang, labels, slot: slotLabels, subjects, demoMode }:
         <Field id="location" label={labels.location} error={message("location")}>
           <input {...errorProps("location", message("location"))} {...bind("location")} className="field" required />
         </Field>
+      </div>
+      <details className="rounded-xl border border-stroke bg-surface-soft p-4">
+        <summary className="cursor-pointer font-bold text-content">{lang === "te" ? "మరిన్ని వివరాలు (ఐచ్ఛికం)" : "More details (optional)"}</summary>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
         <Field id="plotSize" label={optional(labels.plotSize)}>
           <input id="plotSize" {...bind("plotSize")} className="field" type="number" inputMode="numeric" min={1} />
         </Field>
@@ -122,7 +124,7 @@ export function LeadForm({ lang, labels, slot: slotLabels, subjects, demoMode }:
           </select>
         </Field>
         <fieldset>
-          <legend className="font-semibold text-navy">{optional(labels.ownPlot)}</legend>
+          <legend className="font-semibold text-content">{optional(labels.ownPlot)}</legend>
           <div className="mt-1 grid grid-cols-2 gap-2">
             {[labels.yes, labels.no].map((answer) => (
               <label key={answer} className="choice">
@@ -132,16 +134,16 @@ export function LeadForm({ lang, labels, slot: slotLabels, subjects, demoMode }:
             ))}
           </div>
         </fieldset>
-      </div>
-
-      <section aria-labelledby="slot-title" className="border-t border-line pt-4">
-        <h2 id="slot-title" className="mb-3 text-xl font-bold text-navy">{optional(slotLabels.title)}</h2>
-        <SlotPicker lang={lang} labels={slotLabels} value={slot} onChange={setSlot} />
-      </section>
+        </div>
+        <section aria-labelledby="slot-title" className="mt-5 border-t border-stroke pt-4">
+          <h2 id="slot-title" className="mb-2 text-lg font-bold text-content">{lang === "te" ? "సైట్ సందర్శన కోసం సమయం కోరండి (ఐచ్ఛికం)" : "Request a site visit time (optional)"}</h2>
+          <SlotPicker lang={lang} labels={slotLabels} value={slot} onChange={setSlot} />
+        </section>
+      </details>
 
       <div>
-        <button type="submit" className="btn btn-primary w-full sm:w-auto sm:min-w-56">{labels.submit}</button>
-        <p className="mt-2 text-sm text-muted">{labels.consent}</p>
+        <button type="submit" className="btn btn-primary w-full sm:w-auto sm:min-w-56">{lang === "te" ? "WhatsApp సందేశం సిద్ధం చేయండి" : "Prepare WhatsApp enquiry"}</button>
+        <p className="mt-2 text-sm text-content-muted">{lang === "te" ? "WhatsAppలో సందేశం తెరుచుకున్న తర్వాత, పంపడానికి Send నొక్కండి." : "Your enquiry opens as a prepared WhatsApp message. Tap Send there to share it."}</p>
       </div>
     </form>
   );
