@@ -39,7 +39,8 @@ export async function removeProjectPermanently(id: string) {
   if (imageDeleteError) throw new HttpError(503, "Project images could not be removed.");
   const { data, error } = await db.from("managed_projects").delete().eq("id", id).select("id").maybeSingle();
   if (error || !data) throw new HttpError(503, "Project could not be removed.");
-  if (images?.length) await db.storage.from("project-images").remove(images.map((image) => image.path));
+  const legacy = images?.map((image) => image.path).filter((path) => !path.startsWith("drive:")) ?? [];
+  if (legacy.length) await db.storage.from("project-images").remove(legacy);
   return { id: existing.id, removed: true };
 }
 async function checkImages(p: Project, id: string) {

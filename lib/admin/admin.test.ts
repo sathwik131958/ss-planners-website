@@ -1,6 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import sharp from "sharp";
 vi.mock("server-only", () => ({}));
+vi.mock("./drive", () => ({ uploadDriveImage: async () => "drive-test-file", deleteDriveImage: async () => {}, downloadDriveImage: async () => new Response(), driveConfigured: () => false, connected: async () => false }));
 const state = vi.hoisted(() => ({
   tables: new Map<string, Record<string, unknown>[]>(),
   jar: new Map<string, string>(),
@@ -152,7 +153,7 @@ import {
 } from "./security";
 import { validateImage, maxUploadBytes } from "./upload";
 import { GET, POST } from "../../app/api/admin/projects/route";
-import { PATCH, DELETE } from "../../app/api/admin/projects/[id]/route";
+import { PATCH } from "../../app/api/admin/projects/[id]/route";
 import { POST as upload } from "../../app/api/admin/uploads/route";
 import { POST as signIn } from "../../app/api/admin/session/route";
 const adminId = "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa";

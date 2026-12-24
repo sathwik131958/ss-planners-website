@@ -5,6 +5,7 @@ import { record } from "@/lib/admin/projects";
 import { failure, result } from "@/lib/admin/http";
 import { maxUploadBytes, validateImage } from "@/lib/admin/upload";
 import { completeProjectTranslations } from "@/lib/admin/translation";
+import { uploadDriveImage, deleteDriveImage } from "@/lib/admin/drive";
 export const runtime = "nodejs";
 export async function POST(request: Request) {
   try {
@@ -42,20 +43,15 @@ export async function POST(request: Request) {
       request.headers.get("content-type") ?? "",
     );
     const translatedAlt = (await completeProjectTranslations({ alt }, undefined, true) as { alt: typeof alt }).alt;
-    const id = randomUUID(),
-      path = `${project.id}/${id}.webp`;
+    const id = randomUUID();
     const db = backend();
-    const uploaded = await db.storage
-      .from("project-images")
-      .upload(path, bytes, { contentType: "image/webp", upsert: false });
-    if (uploaded.error)
-      throw new HttpError(503, "Image could not be uploaded.");
+    const driveFileId = await uploadDriveImage(id, bytes);
     const { error } = await db
       .from("project_images")
-      .insert({ id, project_id: project.id, path, alt: translatedAlt });
+      .insert({ id, project_id: project.id, path: `drive:${driveFileId}`, alt: translatedAlt });
     if (error) {
-      await db.storage.from("project-images").remove([path]);
-      throw new HttpError(503, "Image could not be registered.");
+      await deleteDriveImage(driveFileId).catch(() => {});
+      throw new HttpError(503, "Image could not be registered. Apply migration 003.");
     }
     return result({ ref: `/api/project-images/${id}`, alt: translatedAlt }, 201);
   } catch (error) {
