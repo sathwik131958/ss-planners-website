@@ -621,7 +621,7 @@ export function ProjectEditor({ initial }: { initial?: ProjectRecord }) {
             <aside className="rounded-lg border border-stroke p-4" aria-label="Other project images">
               <h3 className="font-bold">Other project images (optional)</h3>
               <p className="mt-2 text-sm text-content-muted">Add up to five images here or in optional stages below. {otherImageCount} of 5 used.</p>
-              <div className="mt-4 grid grid-cols-2 gap-3">
+              <div className="mt-4 grid grid-cols-1 gap-3 min-[375px]:grid-cols-2">
                 {(project.gallery ?? []).map((ref) => <div key={ref} className="space-y-2"><Photo refValue={ref.startsWith("/api/") ? ref : `/images/projects/${project.slug}/${ref}`} alt={project.photoAlts?.[ref]?.en || "Project image"} /><button type="button" className="btn btn-secondary w-full" onClick={() => update({ gallery: project.gallery.filter((image) => image !== ref) })}>Remove image</button></div>)}
               </div>
               {otherImageCount < 5 && <div className="mt-4"><Upload ensureProject={ensureProject} defaultAlt={project.title} onBusy={setUploading} onUpload={(ref, alt, base) => otherImageUploaded(ref, alt, base)} /></div>}

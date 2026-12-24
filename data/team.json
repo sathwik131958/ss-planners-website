@@ -18,6 +18,15 @@
       "en": "",
       "te": ""
     },
-    "image": ""
+    "image": "nagaraju.jpeg"
+  },
+  {
+    "id": "mounika",
+    "name": { "en": "V. Mounika", "te": "వి. మౌనిక" },
+    "role": { "en": "B-Tech Civil Engineer", "te": "బి-టెక్ సివిల్ ఇంజనీర్" },
+    "employment": "inhouse",
+    "experience": { "en": "", "te": "" },
+    "about": { "en": "Building Planner, Architect", "te": "బిల్డింగ్ ప్లానర్, ఆర్కిటెక్ట్" },
+    "image": "mounika.png"
   }
 ]

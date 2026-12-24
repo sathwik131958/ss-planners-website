@@ -31,7 +31,7 @@ export function ProjectPresentation({ project, lang }: { project: Project; lang:
             <span className="chip bg-surface-soft text-content">{statusText(project, lang)}</span>
           </div>
           <SectionHeading as="h1" title={t(project.title, lang)} />
-          <dl className="card grid grid-cols-2 gap-4 sm:grid-cols-5">
+          <dl className="card grid grid-cols-1 gap-4 min-[375px]:grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
             {facts.map(([label, value]) => (
               <div key={label} className="min-w-0">
                 <dt className="text-sm text-content-muted">{label}</dt>

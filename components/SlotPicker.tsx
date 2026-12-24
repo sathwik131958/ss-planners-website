@@ -34,7 +34,7 @@ export function SlotPicker({ lang, labels, value, onChange }: {
     <div className="space-y-4">
       <fieldset>
         <legend className="font-semibold text-content">{labels.day}</legend>
-        <div className="mt-1 grid min-h-24 grid-cols-3 gap-2 sm:grid-cols-4 lg:grid-cols-7">
+        <div className="mt-1 grid min-h-24 grid-cols-2 gap-2 min-[375px]:grid-cols-3 sm:grid-cols-4 lg:grid-cols-7">
           {today && nextDays(today).map((day) => (
             <label key={day} className="choice text-sm">
               <input type="radio" name="day" className="sr-only" checked={value.day === day} onChange={() => onChange({ ...value, day })} />

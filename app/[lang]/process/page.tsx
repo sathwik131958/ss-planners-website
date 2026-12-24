@@ -1,7 +1,7 @@
 import { CtaBand } from "@/components/CtaBand";
 import { CheckIcon } from "@/components/Icons";
-import { PageShell } from "@/components/PageShell";
 import { SectionHeading } from "@/components/SectionHeading";
+import pages from "@/data/pages.json";
 import process from "@/data/process.json";
 import { fill, getLocalized, href, t } from "@/lib/i18n";
 import { getLang } from "@/lib/params";
@@ -17,13 +17,14 @@ export default async function ProcessPage({ params }: PageProps<"/[lang]/process
   const labels = getLocalized(ui.process, lang);
 
   return (
-    <PageShell page="process" lang={lang}>
+    <div className="bg-[url('/images/process-background.png')] bg-cover bg-center bg-scroll pb-12 lg:bg-fixed">
+      <div className="wrap pt-8 sm:pt-12"><div className="mb-8 rounded-xl border border-stroke bg-surface/95 p-5 shadow-lg sm:p-7"><SectionHeading as="h1" title={t(pages.process.title, lang)} intro={t(pages.process.intro, lang)} /></div></div>
       <div className="wrap space-y-12">
         <section>
-          <SectionHeading title={labels.stages} />
+          <div className="mb-5 inline-block rounded-lg bg-surface/95 px-5 py-3 shadow-lg"><SectionHeading title={labels.stages} /></div>
           <ol className="space-y-4 border-l-2 border-accent pl-4">
             {process.stages.map((stage, i) => (
-              <li key={stage.title.en} className="card">
+              <li key={stage.title.en} className="card bg-surface/95 shadow-lg">
                 <p className="text-sm font-bold text-link">{fill(labels.stage, { n: i + 1 })}</p>
                 <h3 className="text-lg font-bold text-content">{t(stage.title, lang)}</h3>
                 <p>{t(stage.description, lang)}</p>
@@ -39,13 +40,13 @@ export default async function ProcessPage({ params }: PageProps<"/[lang]/process
         </section>
 
         <section>
-          <SectionHeading title={labels.approvals} />
-          <ul className="card list-disc space-y-2 pl-9">
+          <div className="mb-5 inline-block rounded-lg bg-surface/95 px-5 py-3 shadow-lg"><SectionHeading title={labels.approvals} /></div>
+          <ul className="card list-disc space-y-2 bg-surface/95 pl-9 shadow-lg">
             {process.approvals.map((line) => <li key={line.en}>{t(line, lang)}</li>)}
           </ul>
         </section>
       </div>
       <CtaBand title={labels.ctaTitle} label={labels.cta} to={href(lang, "/contact")} />
-    </PageShell>
+    </div>
   );
 }

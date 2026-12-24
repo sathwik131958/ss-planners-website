@@ -13,6 +13,8 @@ export function NavLinks({ items, menuLabel, navLabel, moreLabel }: { items: Ite
   const more = useRef<HTMLDetailsElement>(null);
   const primary = items.filter((item) => ["projects", "packages", "contact"].includes(item.key));
   const secondary = items.filter((item) => !["projects", "packages", "contact"].includes(item.key));
+  const publicItems = items.filter((item) => item.key !== "admin");
+  const adminItem = items.filter((item) => item.key === "admin");
 
   const links = (subset: Item[]) =>
     subset.map((item) => (
@@ -31,7 +33,7 @@ export function NavLinks({ items, menuLabel, navLabel, moreLabel }: { items: Ite
 
   return (
     <>
-      <details ref={menu} className="group 2xl:hidden">
+      <details ref={menu} className="group xl:hidden">
         <summary className="btn min-h-11 cursor-pointer list-none border border-stroke px-3 text-content [&::-webkit-details-marker]:hidden">
           <MenuIcon />
           <span className="sr-only sm:not-sr-only">{menuLabel}</span>
@@ -44,13 +46,13 @@ export function NavLinks({ items, menuLabel, navLabel, moreLabel }: { items: Ite
           </div>
         </nav>
       </details>
-      <nav aria-label={navLabel} className="hidden 2xl:block">
-        <ul className="flex items-center gap-1">
-          {links(primary)}
+      <nav aria-label={navLabel} className="hidden min-w-0 flex-1 xl:block">
+        <ul className="flex flex-wrap items-center justify-center gap-x-1 gap-y-0 text-sm 2xl:text-base">
+          {links(publicItems)}
           <li>
             <details ref={more} className="relative">
               <summary className="flex min-h-11 cursor-pointer list-none items-center rounded-md px-3 font-semibold text-content hover:bg-surface-soft [&::-webkit-details-marker]:hidden">{moreLabel}<span aria-hidden="true" className="ml-1 text-xs">▾</span></summary>
-              <ul className="absolute right-0 top-full z-50 w-52 rounded-lg border border-stroke bg-surface p-2 shadow-xl">{links(secondary)}</ul>
+              <ul className="absolute right-0 top-full z-50 w-52 rounded-lg border border-stroke bg-surface p-2 shadow-xl">{links(adminItem)}</ul>
             </details>
           </li>
         </ul>

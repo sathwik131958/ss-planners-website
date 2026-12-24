@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { CtaBand } from "@/components/CtaBand";
-import { PageShell } from "@/components/PageShell";
+import { SectionHeading } from "@/components/SectionHeading";
+import Image from "next/image";
+import pages from "@/data/pages.json";
 import services from "@/data/services.json";
 import { getLocalized, href, t } from "@/lib/i18n";
 import { getLang } from "@/lib/params";
@@ -16,10 +18,13 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
   const labels = getLocalized(ui.services, lang);
 
   return (
-    <PageShell page="services" lang={lang}>
+    <div className="relative isolate overflow-hidden bg-navy pb-12">
+      <Image src="/images/services-background.png" alt="" fill sizes="100vw" priority className="-z-10 object-cover object-center" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-navy/65 via-navy/30 to-navy/70" aria-hidden="true" />
+      <div className="wrap pt-8 sm:pt-12"><div className="mb-6 rounded-xl bg-surface/95 p-5 sm:p-7"><SectionHeading as="h1" title={t(pages.services.title, lang)} intro={t(pages.services.intro, lang)} /></div></div>
       <div className="wrap grid gap-5 lg:grid-cols-2">
         {services.map((service) => (
-          <section key={service.id} id={service.id} className="card flex flex-col gap-3">
+          <section key={service.id} id={service.id} className="card flex flex-col gap-3 bg-surface/95 shadow-xl">
             <h2 className="text-xl font-bold text-content">{t(service.title, lang)}</h2>
             <p className="text-content-muted">{t(service.summary, lang)}</p>
             <h3 className="font-bold text-content">{labels.how}</h3>
@@ -31,6 +36,6 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
         ))}
       </div>
       <CtaBand title={labels.ctaTitle} label={t(ui.common.enquire, lang)} to={href(lang, "/contact")} />
-    </PageShell>
+    </div>
   );
 }

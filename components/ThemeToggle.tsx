@@ -32,7 +32,7 @@ export function ThemeToggle({ lang }: { lang: Lang }) {
   return (
     <label className="flex items-center gap-1 text-sm font-medium text-content">
       <span className="sr-only">{labels.label}</span>
-      <select ref={select} aria-label={labels.label} defaultValue="system" onChange={(event) => choose(event.target.value as Choice)} className="min-h-11 w-25 rounded-lg border border-stroke bg-surface px-1.5 text-content sm:w-auto">
+      <select ref={select} aria-label={labels.label} defaultValue="system" onChange={(event) => choose(event.target.value as Choice)} className="min-h-11 w-20 rounded-lg border border-stroke bg-surface px-1.5 text-content sm:w-auto">
         <option value="system">{labels.system}</option>
         <option value="light">{labels.light}</option>
         <option value="dark">{labels.dark}</option>
