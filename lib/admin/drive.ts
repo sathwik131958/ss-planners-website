@@ -67,3 +67,18 @@ export async function downloadDriveImage(fileId: string) {
 export async function deleteDriveImage(fileId: string) {
   await driveRequest(`https://www.googleapis.com/drive/v3/files/${encodeURIComponent(fileId)}`, { method: "DELETE" });
 }
+async function projectFolderId() {
+  const { data, error } = await backend().from("admin_integrations").select("folder_id").eq("name", "google-drive").maybeSingle();
+  if (error || !data?.folder_id) throw new HttpError(503, "Google Drive is not connected.");
+  return data.folder_id as string;
+}
+export async function setProjectImageTrashed(fileId: string, trashed: boolean) {
+  const folderId = await projectFolderId();
+  const url = `https://www.googleapis.com/drive/v3/files/${encodeURIComponent(fileId)}`;
+  const metadata = await (await driveRequest(`${url}?fields=id,parents,mimeType,trashed`)).json();
+  if (!metadata.parents?.includes(folderId) || metadata.mimeType !== "image/webp")
+    throw new HttpError(409, "Image is outside the website Projects folder; nothing was moved to Trash.");
+  if (!!metadata.trashed === trashed) return false;
+  await driveRequest(`${url}?fields=id,trashed`, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ trashed }) });
+  return true;
+}

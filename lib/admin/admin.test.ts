@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import sharp from "sharp";
 vi.mock("server-only", () => ({}));
-vi.mock("./drive", () => ({ uploadDriveImage: async () => "drive-test-file", deleteDriveImage: async () => {}, downloadDriveImage: async () => new Response(), driveConfigured: () => false, connected: async () => false }));
+vi.mock("./drive", () => ({ uploadDriveImage: async () => "drive-test-file", deleteDriveImage: async () => {}, downloadDriveImage: async () => new Response(), setProjectImageTrashed: async (id: string, value: boolean) => { state.trashedFiles.push(`${id}:${value}`); return true; }, driveConfigured: () => false, connected: async () => false }));
 const state = vi.hoisted(() => ({
   tables: new Map<string, Record<string, unknown>[]>(),
   jar: new Map<string, string>(),
@@ -12,6 +12,7 @@ const state = vi.hoisted(() => ({
   loginId: "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
   loginCalls: 0,
   loginCredentials: null as null | Record<string, string>,
+  trashedFiles: [] as string[],
 }));
 vi.mock("@supabase/supabase-js", () => ({
   createClient: () => ({
@@ -53,7 +54,16 @@ vi.mock("./backend", () => ({
         }),
       },
     },
-    rpc: async () => ({ data: !state.limited, error: null }),
+    rpc: async (name: string, args?: { target_id?: string }) => {
+      if (name === "admin_delete_project_with_images") {
+        const projects = state.tables.get("managed_projects") ?? [];
+        const found = projects.some((row) => row.id === args?.target_id);
+        state.tables.set("managed_projects", projects.filter((row) => row.id !== args?.target_id));
+        state.tables.set("project_images", (state.tables.get("project_images") ?? []).filter((row) => row.project_id !== args?.target_id));
+        return { data: found, error: null };
+      }
+      return { data: !state.limited, error: null };
+    },
     from: (table: string) => {
       let operation = "read",
         patch: Record<string, unknown> = {},
@@ -174,6 +184,7 @@ const project = (): Project => ({
 beforeEach(() => {
   state.tables.clear();
   state.jar.clear();
+  state.trashedFiles = [];
   state.enabled = true;
   state.limited = false;
   state.banned = false;
@@ -300,9 +311,11 @@ describe("server authorization", () => {
 describe("project publishing lifecycle", () => {
   it("publishes a new project and permanently removes it from admin and public lists", async () => {
     const created = await createProject(project(), adminId);
+    state.tables.set("project_images", [{ id: "photo", project_id: created.id, path: "drive:project-photo" }]);
     const published = await changeProject(created.id, { action: "publish", revision: created.revision, document: created.document });
     expect((await publishedProjects()).map((item) => item.slug)).toContain(published.slug);
     await removeProjectPermanently(published.id);
+    expect(state.trashedFiles).toEqual(["project-photo:true"]);
     expect((await records()).map((item) => item.id)).not.toContain(published.id);
     expect((await publishedProjects()).map((item) => item.slug)).not.toContain(published.slug);
     await expect(record(published.id)).rejects.toMatchObject({ status: 404 });

@@ -1,6 +1,7 @@
 import "server-only";
 import { backend } from "./backend";
 import { HttpError } from "./security";
+import { setProjectImageTrashed } from "./drive";
 import { completeProjectTranslations } from "./translation";
 import {
   projectImages,
@@ -35,10 +36,20 @@ export async function removeProjectPermanently(id: string) {
   const db = backend();
   const { data: images, error: imageReadError } = await db.from("project_images").select("path").eq("project_id", id);
   if (imageReadError) throw new HttpError(503, "Project images could not be checked.");
-  const { error: imageDeleteError } = await db.from("project_images").delete().eq("project_id", id);
-  if (imageDeleteError) throw new HttpError(503, "Project images could not be removed.");
-  const { data, error } = await db.from("managed_projects").delete().eq("id", id).select("id").maybeSingle();
-  if (error || !data) throw new HttpError(503, "Project could not be removed.");
+  const migrationCheck = await db.rpc("admin_delete_project_with_images", { target_id: "00000000-0000-0000-0000-000000000000" });
+  if (migrationCheck.error) throw new HttpError(503, "Project removal is not ready. Apply migration 004 before removing projects.");
+  const driveFiles = images?.map((image) => image.path).filter((path) => path.startsWith("drive:")).map((path) => path.slice(6)) ?? [];
+  const trashed: string[] = [];
+  try {
+    for (const fileId of driveFiles) {
+      if (await setProjectImageTrashed(fileId, true)) trashed.push(fileId);
+    }
+    const { data, error } = await db.rpc("admin_delete_project_with_images", { target_id: id });
+    if (error || !data) throw new HttpError(503, "Project could not be removed. Apply migration 004.");
+  } catch (error) {
+    await Promise.allSettled(trashed.map((fileId) => setProjectImageTrashed(fileId, false)));
+    throw error;
+  }
   const legacy = images?.map((image) => image.path).filter((path) => !path.startsWith("drive:")) ?? [];
   if (legacy.length) await db.storage.from("project-images").remove(legacy);
   return { id: existing.id, removed: true };

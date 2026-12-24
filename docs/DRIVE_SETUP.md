@@ -25,4 +25,8 @@ Do not place client secrets or tokens in source control or screenshots. Do not b
 4. Save a project and verify it appears on the public Projects page.
 5. Remove a test project and verify it disappears from public and admin lists. This does not delete unrelated Drive files or the future Financial info folder.
 
+## Project removal
+
+Before deploying project removal with Drive Trash, run `supabase/migrations/004_remove_project_with_images.sql` in the Supabase SQL Editor. It creates an admin-only database function that removes the project record and its image metadata together. The server first confirms that each Drive image belongs to the connected website Projects folder, then moves those images to Drive Trash. If that step fails, the project stays in Admin so removal can be retried. Files in the Financial info folder are never targeted. Legacy images still in Supabase Storage are removed from that bucket after the project record is deleted; they cannot be moved to Google Drive Trash until migrated.
+
 Existing image files are not migrated by this change. Keep the Supabase `project-images` bucket until each existing image has been copied and verified. Email and SMS storage alerts require separate delivery providers and are not part of this connection.

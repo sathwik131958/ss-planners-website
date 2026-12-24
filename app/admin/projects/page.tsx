@@ -13,10 +13,10 @@ export default async function Projects({ searchParams }: { searchParams: Promise
   return (
     <>
       <AdminNav />
-      <div className="card mb-6 flex flex-wrap items-center justify-between gap-3">
-        <div><p className="font-bold">Google Drive images: {driveReady ? "Connected" : "Not connected"}</p><p className="text-sm text-content-muted">New image uploads require a verified Drive connection. Existing Supabase images remain available.</p>{driveResult === "failed" && <p role="alert">Drive connection failed. Check the Google account, folder access, and OAuth settings.</p>}{driveResult === "new-folder" && <p role="status">Google could not grant access to the original folder. A new “SS Planners Website Projects” folder was created in your Drive for website images.</p>}</div>
-        {!driveReady && <Link className="btn btn-secondary" href="/api/admin/drive/connect/" prefetch={false}>Connect Google Drive</Link>}
-      </div>
+      {(!driveReady || driveResult === "new-folder") && <div className="card mb-6 flex flex-wrap items-center justify-between gap-3">
+        <div>{!driveReady && <p role="alert" className="font-bold">Image uploads are unavailable until Google Drive is reconnected.</p>}{driveResult === "failed" && <p>Check the Google account, folder access, and OAuth settings.</p>}{driveResult === "new-folder" && <p role="status">Google could not grant access to the original folder. A new “SS Planners Website Projects” folder was created in your Drive for website images.</p>}</div>
+        {!driveReady && <Link className="btn btn-secondary" href="/api/admin/drive/connect/" prefetch={false}>Reconnect Google Drive</Link>}
+      </div>}
       <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
         <div>
           <h1 className="text-3xl font-bold">Completed projects</h1>

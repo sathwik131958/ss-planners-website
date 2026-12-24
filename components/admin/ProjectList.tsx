@@ -20,7 +20,7 @@ export function ProjectList({ items }: { items: ProjectRecord[] }) {
   async function removeProject(project: ProjectRecord) {
     if (
       !window.confirm(
-        `Remove "${project.document.title.en}" from the website and admin project list?`,
+        `Remove "${project.document.title.en}" from the website and admin project list? Its Google Drive project images will move to Drive Trash.`,
       )
     ) return;
     setRemovingId(project.id);
