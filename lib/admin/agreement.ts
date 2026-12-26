@@ -54,6 +54,16 @@ export function agreementHtml(input: unknown) {
     </style></head><body><div class="watermark"><span class="watermark-logo">SS</span><span>SS PLANNERS & BUILDERS</span></div><main>${content.join("")}</main></body></html>`;
 }
 
+export function agreementCustomerName(input: unknown) {
+  const detailsIndex = template.findIndex((block) => block.kind === "table" && block.role === "details");
+  const details = Array.isArray(input) ? input[detailsIndex] : null;
+  const raw = details?.rows?.[0]?.[1];
+  if (typeof raw !== "string") throw new HttpError(400, "Enter the customer's full name before printing.");
+  const name = Array.from(raw.replace(/[_\\/:*?"<>|\u0000-\u001f]/g, " ").replace(/\s+/g, " ").trim()).slice(0, 100).join("").trim();
+  if (!name) throw new HttpError(400, "Enter the customer's full name before printing.");
+  return name;
+}
+
 async function agreementFolderId() {
   const db = backend();
   const existing = await db.from("admin_integrations").select("folder_id").eq("name", integrationName).maybeSingle();
@@ -78,15 +88,14 @@ async function agreementFolderId() {
   return created.id as string;
 }
 
-export async function storeAgreement(html: string) {
+export async function storeAgreement(html: string, customerName: string) {
   const folderId = await agreementFolderId();
   const folder = await (await driveRequest(`https://www.googleapis.com/drive/v3/files/${folderId}?fields=id,mimeType,trashed,permissions(type,role)`)).json();
   if (folder.id !== folderId || folder.mimeType !== "application/vnd.google-apps.folder" || folder.trashed)
     throw new HttpError(503, "The website Agreements folder is unavailable. Check its Drive access.");
   if (!Array.isArray(folder.permissions) || folder.permissions.some((permission: { type: string }) => permission.type === "anyone" || permission.type === "domain"))
     throw new HttpError(409, "Set the Agreements folder sharing to Restricted before printing customer details.");
-  const stamp = new Date().toISOString().replace(/[:.]/g, "-");
-  const name = `Agreement-${stamp}.html`;
+  const name = `${customerName}.html`;
   const boundary = `agreement-${randomBytes(12).toString("hex")}`;
   const metadata = JSON.stringify({ name, mimeType: "text/html", parents: [folderId] });
   const body = Buffer.concat([
