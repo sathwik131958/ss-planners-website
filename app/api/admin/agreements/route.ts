@@ -7,8 +7,8 @@ export async function POST(request: Request) {
     await guardWrite(request);
     const body = await jsonBody(request, 150000);
     const html = agreementHtml(body?.blocks);
-    const id = await storeAgreement(html);
-    return result({ id }, 201);
+    const saved = await storeAgreement(html);
+    return result(saved, 201);
   } catch (error) {
     return failure(error);
   }

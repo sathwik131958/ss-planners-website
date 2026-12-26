@@ -1,10 +1,11 @@
 import "server-only";
 import { randomBytes } from "node:crypto";
 import template from "@/data/agreementTemplate.json";
+import { backend } from "./backend";
 import { driveRequest } from "./drive";
 import { HttpError } from "./security";
 
-const folderId = "11eDn5Pw1n2OSWC-Mu0CJ3gqV7yYW43rF";
+const integrationName = "google-drive-agreements";
 type EditedBlock = { text: string } | { rows: string[][] };
 
 function escapeHtml(value: string) {
@@ -53,10 +54,35 @@ export function agreementHtml(input: unknown) {
     </style></head><body><div class="watermark"><span class="watermark-logo">SS</span><span>SS PLANNERS & BUILDERS</span></div><main>${content.join("")}</main></body></html>`;
 }
 
+async function agreementFolderId() {
+  const db = backend();
+  const existing = await db.from("admin_integrations").select("folder_id").eq("name", integrationName).maybeSingle();
+  if (existing.error) throw new HttpError(503, "Could not check the Agreements folder.");
+  if (existing.data?.folder_id) return existing.data.folder_id as string;
+
+  const created = await (await driveRequest("https://www.googleapis.com/drive/v3/files?fields=id,mimeType", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ name: "SS Planners Website Agreements", mimeType: "application/vnd.google-apps.folder" }),
+  })).json();
+  if (!created.id || created.mimeType !== "application/vnd.google-apps.folder")
+    throw new HttpError(503, "Google Drive did not create the Agreements folder.");
+  const connected = await db.from("admin_integrations").select("encrypted_token").eq("name", "google-drive").maybeSingle();
+  if (connected.error || !connected.data?.encrypted_token) throw new HttpError(503, "Reconnect Google Drive in Admin.");
+  const saved = await db.from("admin_integrations").upsert({
+    name: integrationName,
+    folder_id: created.id,
+    encrypted_token: connected.data.encrypted_token,
+  });
+  if (saved.error) throw new HttpError(503, "Could not remember the Agreements folder.");
+  return created.id as string;
+}
+
 export async function storeAgreement(html: string) {
+  const folderId = await agreementFolderId();
   const folder = await (await driveRequest(`https://www.googleapis.com/drive/v3/files/${folderId}?fields=id,mimeType,trashed,permissions(type,role)`)).json();
   if (folder.id !== folderId || folder.mimeType !== "application/vnd.google-apps.folder" || folder.trashed)
-    throw new HttpError(503, "The Agreements folder is unavailable. Check its Drive access.");
+    throw new HttpError(503, "The website Agreements folder is unavailable. Check its Drive access.");
   if (!Array.isArray(folder.permissions) || folder.permissions.some((permission: { type: string }) => permission.type === "anyone" || permission.type === "domain"))
     throw new HttpError(409, "Set the Agreements folder sharing to Restricted before printing customer details.");
   const stamp = new Date().toISOString().replace(/[:.]/g, "-");
@@ -72,5 +98,5 @@ export async function storeAgreement(html: string) {
     method: "POST", headers: { "Content-Type": `multipart/related; boundary=${boundary}` }, body: new Uint8Array(body),
   })).json();
   if (!saved.id || !saved.parents?.includes(folderId)) throw new HttpError(503, "Drive did not confirm saving the agreement.");
-  return saved.id as string;
+  return { id: saved.id as string, folderUrl: `https://drive.google.com/drive/folders/${folderId}` };
 }

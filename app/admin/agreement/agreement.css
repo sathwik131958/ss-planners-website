@@ -33,6 +33,7 @@
 }
 .agreement-print-button:disabled { opacity: .65; cursor: wait; }
 .agreement-save-message { flex-basis: 100%; margin: 0; font-size: .9rem; font-weight: 700; color: var(--text-primary); }
+.agreement-save-message a { text-decoration: underline; text-underline-offset: 3px; }
 
 .agreement-sheet {
   position: relative;
