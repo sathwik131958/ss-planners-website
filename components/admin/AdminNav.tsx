@@ -25,6 +25,13 @@ export function AdminNav() {
       >
         View website
       </a>
+      <Link
+        className="btn btn-secondary"
+        prefetch={false}
+        href="/admin/agreement/"
+      >
+        Agreement
+      </Link>
       <button
         className="btn btn-secondary sm:ml-auto"
         onClick={async () => {
