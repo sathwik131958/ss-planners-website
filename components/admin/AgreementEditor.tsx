@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import template from "@/data/agreementTemplate.json";
 
 type ParagraphBlock = { kind: "paragraph"; role: string; text: string };
@@ -59,6 +59,38 @@ function AgreementWatermark() {
 
 export function AgreementEditor() {
   const edited = useRef(false);
+  const documentRef = useRef<HTMLElement>(null);
+  const [saving, setSaving] = useState(false);
+  const [message, setMessage] = useState("");
+
+  async function saveAndPrint() {
+    if (!edited.current || !documentRef.current) {
+      setMessage("Fill in the agreement before printing.");
+      return;
+    }
+    const blocks = Array.from(documentRef.current.children).map((element) =>
+      element instanceof HTMLTableElement
+        ? { rows: Array.from(element.rows).map((row) => Array.from(row.cells).map((cell) => cell.innerText)) }
+        : { text: (element as HTMLElement).innerText },
+    );
+    setSaving(true);
+    setMessage("Saving the filled agreement to Google Drive…");
+    try {
+      const response = await fetch("/api/admin/agreements/", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ blocks }),
+      });
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.message || "Could not save the agreement.");
+      setMessage("Saved to the Agreements folder. Opening print…");
+      window.print();
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : "Could not save the agreement. Please try again.");
+    } finally {
+      setSaving(false);
+    }
+  }
 
   useEffect(() => {
     const warnBeforeLeaving = (event: BeforeUnloadEvent) => {
@@ -77,14 +109,16 @@ export function AgreementEditor() {
           <h1 className="text-3xl font-bold text-content">Agreement</h1>
           <p className="mt-1 text-content-muted">Click the document to edit its wording or fill a blank. Print the completed copy before leaving this page.</p>
         </div>
-        <button type="button" className="btn btn-primary agreement-print-button" onClick={() => window.print()}>
+        <button type="button" className="btn btn-primary agreement-print-button" onClick={saveAndPrint} disabled={saving}>
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" width="22" height="22"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v7H6zM18 12h.01"/></svg>
           Print agreement
         </button>
+        {message && <p className="agreement-save-message" role="status">{message}</p>}
       </div>
       <div className="agreement-sheet">
         <AgreementWatermark />
         <article
+          ref={documentRef}
           className="agreement-document"
           contentEditable
           suppressContentEditableWarning
